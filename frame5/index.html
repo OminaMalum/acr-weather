@@ -278,7 +278,7 @@ var E80_FROM = "2026-11-24";       /* 80s look (grid horizon, neon outlines, 80s
   var XMAS=today>=new Date(XMAS_FROM+'T00:00:00')&&today<new Date(XMAS_UNTIL+'T00:00:00');
   var _lk=/[?&]look=(\w+)/.exec(location.search);
   var E80=_lk?_lk[1]==='80s':(!XMAS&&today>=new Date(E80_FROM+'T00:00:00')&&today<new Date(XMAS_FROM+'T00:00:00'));
-  var VHS=_lk?_lk[1]==='vhs':false;
+  var VHS=_lk?_lk[1]==='vhs':XMAS;   /* VHS Christmas look is the Christmas look (Anthony, Nov 29); ?look=glass shows look A */
   if(VHS){XMAS=false;E80=false;}
   if(E80){stage.classList.add('e80');document.getElementById('logo').src='assets/logo80.png';}
   if(XMAS){stage.classList.add('xmas');var _ty=document.getElementById('tyimg');_ty.src='assets/christmas-card.gif';document.getElementById('card').style.backgroundImage='url(assets/christmas-card-still.png)';}
