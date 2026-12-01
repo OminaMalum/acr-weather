@@ -64,18 +64,6 @@
    "name": "ACR Deer Contest.png"
   },
   {
-   "file": "media/09_ACR_Deer_Shoutout_Hayden_Hayes_Boer_Brothers.png",
-   "seconds": 15,
-   "type": "image",
-   "name": "ACR_Deer_Shoutout_Hayden_Hayes_Boer_Brothers.png"
-  },
-  {
-   "file": "media/10_ACR_Deer_Shoutout_Chase_Heath_Smith_and_Sons.png",
-   "seconds": 15,
-   "type": "image",
-   "name": "ACR_Deer_Shoutout_Chase_Heath_Smith_and_Sons.png"
-  },
-  {
    "file": "media/11_Moblico_Alerts_New.png",
    "seconds": 20,
    "type": "image",
@@ -142,18 +130,6 @@
    "seconds": 15,
    "type": "image",
    "name": "ACR Deer Contest.png"
-  },
-  {
-   "file": "media/22_ACR_Deer_Shoutout_Mike_Cromer_WSFCS.png",
-   "seconds": 15,
-   "type": "image",
-   "name": "ACR_Deer_Shoutout_Mike_Cromer_WSFCS.png"
-  },
-  {
-   "file": "media/23_ACR_Deer_Shoutout_Nathan_Moore_Piedmont_Service_Group.png",
-   "seconds": 15,
-   "type": "image",
-   "name": "ACR_Deer_Shoutout_Nathan_Moore_Piedmont_Service_Group.png"
   },
   {
    "file": "media/24_ACR_Meme_Turkey_Stuffed_Condenser.png",
@@ -242,6 +218,12 @@
    "name": "ACR_Deer_Contest_October_Winner_Shellie_Pulse_1920x1080.png"
   },
   {
+   "file": "media/53_ACR_Deer_Contest_November_Winner_Mike_Cromer_1920x1080.png",
+   "seconds": 17,
+   "type": "image",
+   "name": "ACR_Deer_Contest_November_Winner_Mike_Cromer_1920x1080.png"
+  },
+  {
    "file": "media/37_LG_Training_Days_Landscape_1920x1080_Nov16.png",
    "seconds": 20,
    "type": "image",
@@ -276,18 +258,6 @@
    "seconds": 30,
    "type": "video",
    "name": "FEEL_THE_RUSH_In-Store_Video_light.mp4"
-  },
-  {
-   "file": "media/41_ACR_Deer_Shoutout_Brent_Lewis_Roxboro.png",
-   "seconds": 15,
-   "type": "image",
-   "name": "ACR_Deer_Shoutout_Brent_Lewis_Roxboro.png"
-  },
-  {
-   "file": "media/42_ACR_Deer_Shoutout_Jeremy_Hundley_Tri_South.png",
-   "seconds": 15,
-   "type": "image",
-   "name": "ACR_Deer_Shoutout_Jeremy_Hundley_Tri_South.png"
   },
   {
    "file": "media/43_ACR_Shurtape_HVAC_Tape_Landscape_light.mp4",
