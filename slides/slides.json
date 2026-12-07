@@ -269,7 +269,8 @@
    "file": "media/39_Thanksgiving_Closed_TV_1672x941.png",
    "seconds": 15,
    "type": "image",
-   "name": "Thanksgiving_Closed_TV_1672x941.png"
+   "name": "Thanksgiving_Closed_TV_1672x941.png",
+   "off": true
   },
   {
    "file": "media/40_FEEL_THE_RUSH_In-Store_Video_light.mp4",
