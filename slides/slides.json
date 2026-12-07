@@ -9,10 +9,10 @@
    "name": "ACR_80s_Mission_Transition_1920x1080.mp4"
   },
   {
-   "file": "media/02_ACR_Meme_Parts_House_Run.png",
+   "file": "media/54_ACR_Meme_Christmas_10mm.png",
    "seconds": 15,
    "type": "image",
-   "name": "ACR_Meme_Parts_House_Run.png"
+   "name": "ACR_Meme_Christmas_10mm.png"
   },
   {
    "file": "media/52_Christmas_Breakfasts_All_Stores_TV_1920x1080.png",
@@ -34,10 +34,10 @@
    "name": "Copeland_Class_Recap_TV_1920x1080.png"
   },
   {
-   "file": "media/05_ACR_Supply_Quizzes_of_the_Week_1920x1080.mp4",
-   "seconds": 61,
+   "file": "media/57_ACR_Supply_Quizzes_of_the_Week_Dec2026_1920x1080.mp4",
+   "seconds": 60,
    "type": "video",
-   "name": "ACR_Supply_Quizzes_of_the_Week_1920x1080.mp4"
+   "name": "ACR_Supply_Quizzes_of_the_Week_Dec2026_1920x1080.mp4"
   },
   {
    "file": "media/06_Monitor_Raleigh_Tree_90s_1920x1080.png",
@@ -56,6 +56,12 @@
    "seconds": 15,
    "type": "video",
    "name": "48_ACR_80s_Tech_Tip_04_Pump_Oil.mp4"
+  },
+  {
+   "file": "media/58_ACR_Fun_Fact_1902_Carrier.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "ACR_Fun_Fact_1902_Carrier.png"
   },
   {
    "file": "media/08_ACR_Deer_Contest.png",
@@ -88,6 +94,12 @@
    "name": "Feel_the_Rush_TV_1920x1080_v1.png"
   },
   {
+   "file": "media/59_ACR_Fun_Fact_1851_Gorrie.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "ACR_Fun_Fact_1851_Gorrie.png"
+  },
+  {
    "file": "media/15_410A_Gas_Packs_Promo_1920x1080.mp4",
    "seconds": 37,
    "type": "video",
@@ -114,6 +126,12 @@
    "name": "ACR_80s_Find_Us_On_Your_Feed_1920x1080.mp4"
   },
   {
+   "file": "media/60_ACR_Fun_Fact_1904_Worlds_Fair.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "ACR_Fun_Fact_1904_Worlds_Fair.png"
+  },
+  {
    "file": "media/19_ACR_Milwaukee_TV_1_All_Deals_1920x1080.png",
    "seconds": 20,
    "type": "image",
@@ -132,10 +150,10 @@
    "name": "ACR Deer Contest.png"
   },
   {
-   "file": "media/24_ACR_Meme_Turkey_Stuffed_Condenser.png",
+   "file": "media/55_ACR_Meme_Tech_Christmas_List.png",
    "seconds": 15,
    "type": "image",
-   "name": "ACR_Meme_Turkey_Stuffed_Condenser.png"
+   "name": "ACR_Meme_Tech_Christmas_List.png"
   },
   {
    "file": "media/25_ACR_Milwaukee_TV_2_Press_Tools_1920x1080.png",
@@ -156,6 +174,12 @@
    "name": "49_ACR_80s_Tech_Tip_01_Run_Capacitor.mp4"
   },
   {
+   "file": "media/61_ACR_Fun_Fact_1947_Window_Units.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "ACR_Fun_Fact_1947_Window_Units.png"
+  },
+  {
    "file": "media/27_ACR_Streamline_Milwaukee_Promo_1920x1080.mp4",
    "seconds": 25,
    "type": "video",
@@ -174,10 +198,10 @@
    "name": "ClimateMaster_Trilogy_SQ_SV_Training_TV_1920x1080.png"
   },
   {
-   "file": "media/30_ACR_Meme_Little_Thing.png",
+   "file": "media/56_ACR_Meme_Previously_On_Heating_Season.png",
    "seconds": 15,
    "type": "image",
-   "name": "ACR_Meme_Little_Thing.png"
+   "name": "ACR_Meme_Previously_On_Heating_Season.png"
   },
   {
    "file": "media/31_LG_Graphic_redone.png",
@@ -204,6 +228,12 @@
    "seconds": 14,
    "type": "image",
    "name": "TV_01_Promo.png"
+  },
+  {
+   "file": "media/62_ACR_Fun_Fact_52_Percent_Home_Energy.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "ACR_Fun_Fact_52_Percent_Home_Energy.png"
   },
   {
    "file": "media/35_R410A_Campaign_Motion_16x9_1920x1080.mp4",
@@ -240,6 +270,12 @@
    "seconds": 15,
    "type": "video",
    "name": "50_ACR_80s_Tech_Tip_02_Flame_Sensor.mp4"
+  },
+  {
+   "file": "media/63_ACR_Fun_Fact_NC_144_Degree_Swing.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "ACR_Fun_Fact_NC_144_Degree_Swing.png"
   },
   {
    "file": "media/39_Thanksgiving_Closed_TV_1672x941.png",
