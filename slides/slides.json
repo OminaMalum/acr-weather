@@ -1,5 +1,5 @@
 {
- "_how": "Order = play order. seconds = time on screen (videos also stop when they end). Optional: \"start\":\"YYYY-MM-DD\", \"until\":\"YYYY-MM-DD\" (last day shown), \"off\":true to skip.",
+ "_how": "Order = play order. seconds = time on screen (videos also stop when they end). Optional: \"start\":\"YYYY-MM-DD\", \"until\":\"YYYY-MM-DD\" (last day shown), \"off\":true to skip. Optional: \"stores\":[\"winstonsalem\"] = only TVs whose slideshow URL has ?store=winstonsalem; \"every\":N = also repeat after every N other slides.",
  "fade": 1.0,
  "items": [
   {
@@ -7,6 +7,16 @@
    "seconds": 10,
    "type": "video",
    "name": "ACR_80s_Mission_Transition_1920x1080.mp4"
+  },
+  {
+   "file": "media/64_Winston_Raffle_TV.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Winston Raffle TV.png",
+   "stores": [
+    "winstonsalem"
+   ],
+   "every": 5
   },
   {
    "file": "media/54_ACR_Meme_Christmas_10mm.png",
