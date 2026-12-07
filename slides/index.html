@@ -9,8 +9,6 @@
   Sits inside the TPM Zone 1 Web layer (any size, keeps 16:9 fill).
   Edit slides.json to change order, timing, dates. Media lives in media/.
   ?debug=1 shows a small status line.
-  ?store=winstonsalem marks the TV's store: slides.json items with "stores":["winstonsalem"] play only there,
-  and "every":N repeats an item after every N other slides.
 -->
 <style>
 html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hidden}
@@ -39,23 +37,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
 
   function today(){ var d=new Date(); return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2); }
   function live(it){ var t=today(); if (it.off) return false; if (it.start && t < it.start) return false; if (it.until && t > it.until) return false; return true; }
-  // ?store=winstonsalem (letters only, any case) = this TV's store. Items with "stores":[...] only play on those stores' TVs.
-  // Items with "every":N also play again after every N other slides, so they come up more often.
-  var STORE = ((location.search.match(/[?&]store=([^&]*)/)||[])[1]||'').toLowerCase().replace(/[^a-z]/g,'');
-  function forStore(it){ if (!it.stores || !it.stores.length) return true; for (var i=0;i<it.stores.length;i++){ if (String(it.stores[i]).toLowerCase().replace(/[^a-z]/g,'') === STORE) return true; } return false; }
-  function liveItems(){
-    var base = cfg.items.filter(function(it){ return live(it) && forStore(it); });
-    var rep = base.filter(function(it){ return it.every > 0; });
-    if (!rep.length) return base;
-    var out = [], n = 0;
-    base.forEach(function(it){
-      if (it.every > 0) return;
-      out.push(it); n++;
-      rep.forEach(function(r){ if (n % r.every === 0) out.push(r); });
-    });
-    rep.forEach(function(r){ if (out.indexOf(r) < 0) out.push(r); });   // short lists: still play it once
-    return out;
-  }
+  function liveItems(){ return cfg.items.filter(live); }
 
   function loadList(cb){
     var x = new XMLHttpRequest();
