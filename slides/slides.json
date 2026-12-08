@@ -281,6 +281,13 @@
    "off": true
   },
   {
+   "file": "media/66_Closed_Christmas_TV_1920x1080.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Closed Christmas TV.png",
+   "until": "2026-12-25"
+  },
+  {
    "file": "media/40_FEEL_THE_RUSH_In-Store_Video_light.mp4",
    "seconds": 30,
    "type": "video",
