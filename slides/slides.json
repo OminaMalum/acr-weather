@@ -267,7 +267,8 @@
    "file": "media/38_BSG_Counter_Days_2026_TV_Slide_1920x1080.png",
    "seconds": 20,
    "type": "image",
-   "name": "BSG_Counter_Days_2026_TV_Slide_1920x1080.png"
+   "name": "BSG_Counter_Days_2026_TV_Slide_1920x1080.png",
+   "off": true
   },
   {
    "file": "media/45_Furnace_TV_Slide_v2.png",
