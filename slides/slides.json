@@ -29,6 +29,13 @@
    "until": "2026-12-17"
   },
   {
+   "file": "media/69_Raleigh_Christmas_Breakfast_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Raleigh Christmas Breakfast TV.png",
+   "until": "2026-12-17"
+  },
+  {
    "file": "media/65_Merry_Christmas_from_ACR_Durham_1920x1080.png",
    "seconds": 20,
    "type": "image",
@@ -40,6 +47,13 @@
    "seconds": 20,
    "type": "image",
    "name": "Merry Christmas from ACR Carrboro.png",
+   "until": "2027-01-03"
+  },
+  {
+   "file": "media/70_Merry_Christmas_from_ACR_Raleigh_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Merry Christmas from ACR Raleigh.png",
    "until": "2027-01-03"
   },
   {
