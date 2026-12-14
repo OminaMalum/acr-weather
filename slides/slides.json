@@ -1,394 +1,394 @@
 {
-  "_how": "Order = play order. seconds = time on screen (videos also stop when they end). Optional: \"start\":\"YYYY-MM-DD\", \"until\":\"YYYY-MM-DD\" (last day shown), \"off\":true to skip.",
-  "fade": 1.0,
-  "items": [
-    {
-      "file": "media/46_ACR_80s_Mission_Transition_1920x1080.mp4",
-      "seconds": 10,
-      "type": "video",
-      "name": "ACR_80s_Mission_Transition_1920x1080.mp4"
-    },
-    {
-      "file": "media/54_ACR_Meme_Christmas_10mm.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "10mm Socket Meme.png"
-    },
-    {
-      "file": "media/52_Christmas_Breakfasts_All_Stores_TV_1920x1080.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "Christmas_Breakfasts_All_Stores_TV_1920x1080.png",
-      "until": "2026-12-17"
-    },
-    {
-      "file": "media/68_Christmas_Breakfasts_Video_1920x1080.mp4",
-      "seconds": 16,
-      "type": "video",
-      "name": "Christmas Breakfasts TV.mp4",
-      "until": "2026-12-17"
-    },
-    {
-      "file": "media/69_Raleigh_Christmas_Breakfast_1920x1080.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "Raleigh Christmas Breakfast TV.png",
-      "until": "2026-12-17"
-    },
-    {
-      "file": "media/65_Merry_Christmas_from_ACR_Durham_1920x1080.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "Merry Christmas from ACR Durham.png",
-      "until": "2027-01-03"
-    },
-    {
-      "file": "media/66_Merry_Christmas_from_ACR_Carrboro_1920x1080.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "Merry Christmas from ACR Carrboro.png",
-      "until": "2027-01-03"
-    },
-    {
-      "file": "media/70_Merry_Christmas_from_ACR_Raleigh_1920x1080.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "Merry Christmas from ACR Raleigh.png",
-      "until": "2027-01-03"
-    },
-    {
-      "file": "media/73_Copper_and_Plenum_Wire_50_Off_TV_1920x1080.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Copper and Plenum Wire 50 Off TV.png",
-      "start": "2026-12-14"
-    },
-    {
-      "file": "media/03_ACR_Milwaukee_press18_TV_Spotlight_1920x1080.mp4",
-      "seconds": 9,
-      "type": "video",
-      "name": "ACR_Milwaukee_press18_TV_Spotlight_1920x1080.mp4"
-    },
-    {
-      "file": "media/04_Copeland_Class_Recap_TV_1920x1080.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "Copeland_Class_Recap_TV_1920x1080.png",
-      "until": "2026-12-11"
-    },
-    {
-      "file": "media/57_ACR_Supply_Quizzes_of_the_Week_Dec2026_1920x1080.mp4",
-      "seconds": 60,
-      "type": "video",
-      "name": "Quizzes of the Week Dec 2026.mp4"
-    },
-    {
-      "file": "media/06_Monitor_Raleigh_Tree_90s_1920x1080.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "Monitor_Raleigh_Tree_90s_1920x1080.png",
-      "until": "2026-12-10"
-    },
-    {
-      "file": "media/07_ACR_Milwaukee_TV_Long_Loop_1920x1080.mp4",
-      "seconds": 71,
-      "type": "video",
-      "name": "ACR_Milwaukee_TV_Long_Loop_1920x1080.mp4"
-    },
-    {
-      "file": "media/48_ACR_80s_Tech_Tip_04_Pump_Oil.mp4",
-      "seconds": 15,
-      "type": "video",
-      "name": "48_ACR_80s_Tech_Tip_04_Pump_Oil.mp4"
-    },
-    {
-      "file": "media/58_ACR_Fun_Fact_1902_Carrier.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Carrier 1902 Fun Fact.png"
-    },
-    {
-      "file": "media/08_ACR_Deer_Contest.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "ACR Deer Contest.png"
-    },
-    {
-      "file": "media/71_Deer_Shoutout_Nate_Smith_1920x1080.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Nate Smith Shoutout.png"
-    },
-    {
-      "file": "media/11_Moblico_Alerts_New.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "Moblico Alerts New.png"
-    },
-    {
-      "file": "media/12_ACR_Milwaukee_forge_TV_1920x1080.mp4",
-      "seconds": 12,
-      "type": "video",
-      "name": "ACR_Milwaukee_forge_TV_1920x1080.mp4"
-    },
-    {
-      "file": "media/13_ACR_Milwaukee_TV_3_M18_Tools_1920x1080.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "ACR_Milwaukee_TV_3_M18_Tools_1920x1080.png"
-    },
-    {
-      "file": "media/14_Feel_the_Rush_TV_1920x1080_v1.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Feel_the_Rush_TV_1920x1080_v1.png"
-    },
-    {
-      "file": "media/59_ACR_Fun_Fact_1851_Gorrie.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Gorrie 1851 Fun Fact.png"
-    },
-    {
-      "file": "media/15_410A_Gas_Packs_Promo_1920x1080.mp4",
-      "seconds": 37,
-      "type": "video",
-      "name": "410A_Gas_Packs_Promo_1920x1080.mp4"
-    },
-    {
-      "file": "media/16_ACR_Weekly_Forecast_2026-12-14_TV_1920x1080.mp4",
-      "seconds": 18,
-      "type": "video",
-      "name": "ACR_Weekly_Forecast_2026-12-14_TV_1920x1080.mp4",
-      "until": "2026-12-20"
-    },
-    {
-      "file": "media/17_ACR_Weekly_Forecast_2026-12-14_TV_Still.png",
-      "seconds": 13,
-      "type": "image",
-      "name": "ACR_Weekly_Forecast_2026-12-14_TV_Still.png",
-      "until": "2026-12-20"
-    },
-    {
-      "file": "media/60_Freeze_Week_Truck_Parts_TV.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Freeze Week Truck Parts TV.png",
-      "until": "2026-12-18"
-    },
-    {
-      "file": "media/61_Freeze_Week_Text_Alerts_TV.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Freeze Week Text Alerts TV.png",
-      "until": "2026-12-20"
-    },
-    {
-      "file": "media/62_ACR_Website_Ad_TV_Slower_1920x1080.mp4",
-      "seconds": 20,
-      "type": "video",
-      "name": "Website Ad TV Slower.mp4",
-      "until": "2027-01-31"
-    },
-    {
-      "file": "media/47_ACR_80s_Find_Us_On_Your_Feed_1920x1080.mp4",
-      "seconds": 20,
-      "type": "video",
-      "name": "ACR_80s_Find_Us_On_Your_Feed_1920x1080.mp4"
-    },
-    {
-      "file": "media/60_ACR_Fun_Fact_1904_Worlds_Fair.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Worlds Fair 1904 Fun Fact.png"
-    },
-    {
-      "file": "media/19_ACR_Milwaukee_TV_1_All_Deals_1920x1080.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "ACR_Milwaukee_TV_1_All_Deals_1920x1080.png"
-    },
-    {
-      "file": "media/20_ACR_Birthdays_Dec01-15_1920x1080.mp4",
-      "seconds": 16,
-      "type": "video",
-      "name": "ACR_Birthdays_Dec01-15_1920x1080.mp4"
-    },
-    {
-      "file": "media/21_ACR_Deer_Contest.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "ACR Deer Contest.png"
-    },
-    {
-      "file": "media/55_ACR_Meme_Tech_Christmas_List.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Tech Christmas List Meme.png"
-    },
-    {
-      "file": "media/25_ACR_Milwaukee_TV_2_Press_Tools_1920x1080.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "ACR_Milwaukee_TV_2_Press_Tools_1920x1080.png"
-    },
-    {
-      "file": "media/26_ACR_Blog_Promo_TV_1920x1080.mp4",
-      "seconds": 23,
-      "type": "video",
-      "name": "ACR_Blog_Promo_TV_1920x1080.mp4"
-    },
-    {
-      "file": "media/49_ACR_80s_Tech_Tip_01_Run_Capacitor.mp4",
-      "seconds": 15,
-      "type": "video",
-      "name": "49_ACR_80s_Tech_Tip_01_Run_Capacitor.mp4"
-    },
-    {
-      "file": "media/61_ACR_Fun_Fact_1947_Window_Units.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Window Units 1947 Fun Fact.png"
-    },
-    {
-      "file": "media/27_ACR_Streamline_Milwaukee_Promo_1920x1080.mp4",
-      "seconds": 25,
-      "type": "video",
-      "name": "ACR_Streamline_Milwaukee_Promo_1920x1080.png"
-    },
-    {
-      "file": "media/56_ACR_Meme_Previously_On_Heating_Season.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Previously On Heating Season Meme.png"
-    },
-    {
-      "file": "media/72_ACR_2026_Wrapped_TV_1920x1080.mp4",
-      "seconds": 60,
-      "type": "video",
-      "name": "ACR 2026 Wrapped TV.mp4",
-      "until": "2027-01-10"
-    },
-    {
-      "file": "media/31_LG_Graphic_redone.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "LG Graphic redone.png"
-    },
-    {
-      "file": "media/32_Video_88efa417.mp4",
-      "seconds": 15,
-      "type": "video",
-      "name": "Video_88efa417.mp4",
-      "off": true
-    },
-    {
-      "file": "media/33_JB_Pump_Days_Nov_2026_Monitor_Slide_1920x1080.png",
-      "seconds": 16,
-      "type": "image",
-      "name": "JB_Pump_Days_Nov_2026_Monitor_Slide_1920x1080.png",
-      "off": true
-    },
-    {
-      "file": "media/34_TV_01_Promo.png",
-      "seconds": 14,
-      "type": "image",
-      "name": "TV_01_Promo.png"
-    },
-    {
-      "file": "media/62_ACR_Fun_Fact_52_Percent_Home_Energy.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Home Energy 52 Percent Fun Fact.png"
-    },
-    {
-      "file": "media/35_R410A_Campaign_Motion_16x9_1920x1080.mp4",
-      "seconds": 22,
-      "type": "video",
-      "name": "R410A_Campaign_Motion_16x9_1920x1080.mp4"
-    },
-    {
-      "file": "media/53_ACR_Deer_Contest_November_Winner_Mike_Cromer_1920x1080.png",
-      "seconds": 17,
-      "type": "image",
-      "name": "ACR_Deer_Contest_November_Winner_Mike_Cromer_1920x1080.png"
-    },
-    {
-      "file": "media/37_LG_Training_Days_Landscape_1920x1080_Nov16.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "LG_Training_Days_Landscape_1920x1080_Nov16.png"
-    },
-    {
-      "file": "media/38_BSG_Counter_Days_2026_TV_Slide_1920x1080.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "BSG_Counter_Days_2026_TV_Slide_1920x1080.png",
-      "off": true
-    },
-    {
-      "file": "media/45_Furnace_TV_Slide_v2.png",
-      "seconds": 20,
-      "type": "image",
-      "name": "Furnace TV Slide.png"
-    },
-    {
-      "file": "media/50_ACR_80s_Tech_Tip_02_Flame_Sensor.mp4",
-      "seconds": 15,
-      "type": "video",
-      "name": "50_ACR_80s_Tech_Tip_02_Flame_Sensor.mp4"
-    },
-    {
-      "file": "media/63_ACR_Fun_Fact_NC_144_Degree_Swing.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "NC 144 Degree Swing Fun Fact.png"
-    },
-    {
-      "file": "media/39_Thanksgiving_Closed_TV_1672x941.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Thanksgiving_Closed_TV_1672x941.png",
-      "off": true
-    },
-    {
-      "file": "media/66_Closed_Christmas_TV_1920x1080.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Closed Christmas TV.png",
-      "until": "2026-12-25"
-    },
-    {
-      "file": "media/67_Closed_New_Year_TV_1920x1080.png",
-      "seconds": 15,
-      "type": "image",
-      "name": "Closed New Year TV.png",
-      "start": "2026-12-21",
-      "until": "2027-01-01"
-    },
-    {
-      "file": "media/40_FEEL_THE_RUSH_In-Store_Video_light.mp4",
-      "seconds": 30,
-      "type": "video",
-      "name": "FEEL_THE_RUSH_In-Store_Video_light.mp4"
-    },
-    {
-      "file": "media/43_ACR_Shurtape_HVAC_Tape_Landscape_light.mp4",
-      "seconds": 84,
-      "type": "video",
-      "name": "ACR_Shurtape_HVAC_Tape_Landscape_light.mp4"
-    },
-    {
-      "file": "media/51_ACR_80s_Tech_Tip_03_Aux_Heat.mp4",
-      "seconds": 15,
-      "type": "video",
-      "name": "51_ACR_80s_Tech_Tip_03_Aux_Heat.mp4"
-    },
-    {
-      "file": "media/44_ACR_FrogTape_Flashing_Tape_Landscape_light.mp4",
-      "seconds": 99,
-      "type": "video",
-      "name": "ACR_FrogTape_Flashing_Tape_Landscape_light.mp4"
-    }
-  ]
+ "_how": "Order = play order. seconds = time on screen (videos also stop when they end). Optional: \"start\":\"YYYY-MM-DD\", \"until\":\"YYYY-MM-DD\" (last day shown), \"off\":true to skip.",
+ "fade": 1.0,
+ "items": [
+  {
+   "file": "media/46_ACR_80s_Mission_Transition_1920x1080.mp4",
+   "seconds": 10,
+   "type": "video",
+   "name": "ACR_80s_Mission_Transition_1920x1080.mp4"
+  },
+  {
+   "file": "media/54_ACR_Meme_Christmas_10mm.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "10mm Socket Meme.png"
+  },
+  {
+   "file": "media/52_Christmas_Breakfasts_All_Stores_TV_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Christmas_Breakfasts_All_Stores_TV_1920x1080.png",
+   "until": "2026-12-17"
+  },
+  {
+   "file": "media/68_Christmas_Breakfasts_Video_1920x1080.mp4",
+   "seconds": 16,
+   "type": "video",
+   "name": "Christmas Breakfasts TV.mp4",
+   "until": "2026-12-17"
+  },
+  {
+   "file": "media/69_Raleigh_Christmas_Breakfast_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Raleigh Christmas Breakfast TV.png",
+   "until": "2026-12-17"
+  },
+  {
+   "file": "media/65_Merry_Christmas_from_ACR_Durham_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Merry Christmas from ACR Durham.png",
+   "until": "2027-01-03"
+  },
+  {
+   "file": "media/66_Merry_Christmas_from_ACR_Carrboro_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Merry Christmas from ACR Carrboro.png",
+   "until": "2027-01-03"
+  },
+  {
+   "file": "media/70_Merry_Christmas_from_ACR_Raleigh_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Merry Christmas from ACR Raleigh.png",
+   "until": "2027-01-03"
+  },
+  {
+   "file": "media/73_Copper_and_Plenum_Wire_50_Off_TV_1920x1080.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Copper and Plenum Wire 50 Off TV.png",
+   "start": "2026-12-14"
+  },
+  {
+   "file": "media/03_ACR_Milwaukee_press18_TV_Spotlight_1920x1080.mp4",
+   "seconds": 9,
+   "type": "video",
+   "name": "ACR_Milwaukee_press18_TV_Spotlight_1920x1080.mp4"
+  },
+  {
+   "file": "media/04_Copeland_Class_Recap_TV_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Copeland_Class_Recap_TV_1920x1080.png",
+   "until": "2026-12-11"
+  },
+  {
+   "file": "media/57_ACR_Supply_Quizzes_of_the_Week_Dec2026_1920x1080.mp4",
+   "seconds": 60,
+   "type": "video",
+   "name": "Quizzes of the Week Dec 2026.mp4"
+  },
+  {
+   "file": "media/06_Monitor_Raleigh_Tree_90s_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Monitor_Raleigh_Tree_90s_1920x1080.png",
+   "until": "2026-12-10"
+  },
+  {
+   "file": "media/07_ACR_Milwaukee_TV_Long_Loop_1920x1080.mp4",
+   "seconds": 71,
+   "type": "video",
+   "name": "ACR_Milwaukee_TV_Long_Loop_1920x1080.mp4"
+  },
+  {
+   "file": "media/48_ACR_80s_Tech_Tip_04_Pump_Oil.mp4",
+   "seconds": 15,
+   "type": "video",
+   "name": "48_ACR_80s_Tech_Tip_04_Pump_Oil.mp4"
+  },
+  {
+   "file": "media/58_ACR_Fun_Fact_1902_Carrier.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Carrier 1902 Fun Fact.png"
+  },
+  {
+   "file": "media/08_ACR_Deer_Contest.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "ACR Deer Contest.png"
+  },
+  {
+   "file": "media/71_Deer_Shoutout_Nate_Smith_1920x1080.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Nate Smith Shoutout.png"
+  },
+  {
+   "file": "media/11_Moblico_Alerts_New.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Moblico Alerts New.png"
+  },
+  {
+   "file": "media/12_ACR_Milwaukee_forge_TV_1920x1080.mp4",
+   "seconds": 12,
+   "type": "video",
+   "name": "ACR_Milwaukee_forge_TV_1920x1080.mp4"
+  },
+  {
+   "file": "media/13_ACR_Milwaukee_TV_3_M18_Tools_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "ACR_Milwaukee_TV_3_M18_Tools_1920x1080.png"
+  },
+  {
+   "file": "media/14_Feel_the_Rush_TV_1920x1080_v1.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Feel_the_Rush_TV_1920x1080_v1.png"
+  },
+  {
+   "file": "media/59_ACR_Fun_Fact_1851_Gorrie.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Gorrie 1851 Fun Fact.png"
+  },
+  {
+   "file": "media/15_410A_Gas_Packs_Promo_1920x1080.mp4",
+   "seconds": 37,
+   "type": "video",
+   "name": "410A_Gas_Packs_Promo_1920x1080.mp4"
+  },
+  {
+   "file": "media/16_ACR_Weekly_Forecast_2026-12-14_TV_1920x1080.mp4",
+   "seconds": 18,
+   "type": "video",
+   "name": "ACR_Weekly_Forecast_2026-12-14_TV_1920x1080.mp4",
+   "until": "2026-12-20"
+  },
+  {
+   "file": "media/17_ACR_Weekly_Forecast_2026-12-14_TV_Still.png",
+   "seconds": 13,
+   "type": "image",
+   "name": "ACR_Weekly_Forecast_2026-12-14_TV_Still.png",
+   "until": "2026-12-20"
+  },
+  {
+   "file": "media/60_Freeze_Week_Truck_Parts_TV.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Freeze Week Truck Parts TV.png",
+   "until": "2026-12-18"
+  },
+  {
+   "file": "media/61_Freeze_Week_Text_Alerts_TV.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Freeze Week Text Alerts TV.png",
+   "until": "2026-12-20"
+  },
+  {
+   "file": "media/62_ACR_Website_Ad_TV_Slower_1920x1080.mp4",
+   "seconds": 20,
+   "type": "video",
+   "name": "Website Ad TV Slower.mp4",
+   "until": "2027-01-31"
+  },
+  {
+   "file": "media/47_ACR_80s_Find_Us_On_Your_Feed_1920x1080.mp4",
+   "seconds": 20,
+   "type": "video",
+   "name": "ACR_80s_Find_Us_On_Your_Feed_1920x1080.mp4"
+  },
+  {
+   "file": "media/60_ACR_Fun_Fact_1904_Worlds_Fair.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Worlds Fair 1904 Fun Fact.png"
+  },
+  {
+   "file": "media/19_ACR_Milwaukee_TV_1_All_Deals_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "ACR_Milwaukee_TV_1_All_Deals_1920x1080.png"
+  },
+  {
+   "file": "media/20_ACR_Birthdays_Dec01-15_1920x1080.mp4",
+   "seconds": 16,
+   "type": "video",
+   "name": "ACR_Birthdays_Dec01-15_1920x1080.mp4"
+  },
+  {
+   "file": "media/21_ACR_Deer_Contest.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "ACR Deer Contest.png"
+  },
+  {
+   "file": "media/55_ACR_Meme_Tech_Christmas_List.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Tech Christmas List Meme.png"
+  },
+  {
+   "file": "media/25_ACR_Milwaukee_TV_2_Press_Tools_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "ACR_Milwaukee_TV_2_Press_Tools_1920x1080.png"
+  },
+  {
+   "file": "media/26_ACR_Blog_Promo_TV_1920x1080.mp4",
+   "seconds": 23,
+   "type": "video",
+   "name": "ACR_Blog_Promo_TV_1920x1080.mp4"
+  },
+  {
+   "file": "media/49_ACR_80s_Tech_Tip_01_Run_Capacitor.mp4",
+   "seconds": 15,
+   "type": "video",
+   "name": "49_ACR_80s_Tech_Tip_01_Run_Capacitor.mp4"
+  },
+  {
+   "file": "media/61_ACR_Fun_Fact_1947_Window_Units.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Window Units 1947 Fun Fact.png"
+  },
+  {
+   "file": "media/27_ACR_Streamline_Milwaukee_Promo_1920x1080.mp4",
+   "seconds": 25,
+   "type": "video",
+   "name": "ACR_Streamline_Milwaukee_Promo_1920x1080.png"
+  },
+  {
+   "file": "media/56_ACR_Meme_Previously_On_Heating_Season.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Previously On Heating Season Meme.png"
+  },
+  {
+   "file": "media/72_ACR_2026_Wrapped_TV_1920x1080.mp4",
+   "seconds": 60,
+   "type": "video",
+   "name": "ACR 2026 Wrapped TV.mp4",
+   "until": "2027-01-10"
+  },
+  {
+   "file": "media/31_LG_Graphic_redone.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "LG Graphic redone.png"
+  },
+  {
+   "file": "media/32_Video_88efa417.mp4",
+   "seconds": 15,
+   "type": "video",
+   "name": "Video_88efa417.mp4",
+   "off": true
+  },
+  {
+   "file": "media/33_JB_Pump_Days_Nov_2026_Monitor_Slide_1920x1080.png",
+   "seconds": 16,
+   "type": "image",
+   "name": "JB_Pump_Days_Nov_2026_Monitor_Slide_1920x1080.png",
+   "off": true
+  },
+  {
+   "file": "media/34_TV_01_Promo.png",
+   "seconds": 14,
+   "type": "image",
+   "name": "TV_01_Promo.png"
+  },
+  {
+   "file": "media/62_ACR_Fun_Fact_52_Percent_Home_Energy.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Home Energy 52 Percent Fun Fact.png"
+  },
+  {
+   "file": "media/35_R410A_Campaign_Motion_16x9_1920x1080.mp4",
+   "seconds": 22,
+   "type": "video",
+   "name": "R410A_Campaign_Motion_16x9_1920x1080.mp4"
+  },
+  {
+   "file": "media/53_ACR_Deer_Contest_November_Winner_Mike_Cromer_1920x1080.png",
+   "seconds": 17,
+   "type": "image",
+   "name": "ACR_Deer_Contest_November_Winner_Mike_Cromer_1920x1080.png"
+  },
+  {
+   "file": "media/37_LG_Training_Days_Landscape_1920x1080_Nov16.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "LG_Training_Days_Landscape_1920x1080_Nov16.png"
+  },
+  {
+   "file": "media/38_BSG_Counter_Days_2026_TV_Slide_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "BSG_Counter_Days_2026_TV_Slide_1920x1080.png",
+   "off": true
+  },
+  {
+   "file": "media/45_Furnace_TV_Slide_v2.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Furnace TV Slide.png"
+  },
+  {
+   "file": "media/50_ACR_80s_Tech_Tip_02_Flame_Sensor.mp4",
+   "seconds": 15,
+   "type": "video",
+   "name": "50_ACR_80s_Tech_Tip_02_Flame_Sensor.mp4"
+  },
+  {
+   "file": "media/63_ACR_Fun_Fact_NC_144_Degree_Swing.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "NC 144 Degree Swing Fun Fact.png"
+  },
+  {
+   "file": "media/39_Thanksgiving_Closed_TV_1672x941.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Thanksgiving_Closed_TV_1672x941.png",
+   "off": true
+  },
+  {
+   "file": "media/66_Closed_Christmas_TV_1920x1080.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Closed Christmas TV.png",
+   "until": "2026-12-25"
+  },
+  {
+   "file": "media/67_Closed_New_Year_TV_1920x1080.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Closed New Year TV.png",
+   "start": "2026-12-21",
+   "until": "2027-01-01"
+  },
+  {
+   "file": "media/40_FEEL_THE_RUSH_In-Store_Video_light.mp4",
+   "seconds": 30,
+   "type": "video",
+   "name": "FEEL_THE_RUSH_In-Store_Video_light.mp4"
+  },
+  {
+   "file": "media/43_ACR_Shurtape_HVAC_Tape_Landscape_light.mp4",
+   "seconds": 84,
+   "type": "video",
+   "name": "ACR_Shurtape_HVAC_Tape_Landscape_light.mp4"
+  },
+  {
+   "file": "media/51_ACR_80s_Tech_Tip_03_Aux_Heat.mp4",
+   "seconds": 15,
+   "type": "video",
+   "name": "51_ACR_80s_Tech_Tip_03_Aux_Heat.mp4"
+  },
+  {
+   "file": "media/44_ACR_FrogTape_Flashing_Tape_Landscape_light.mp4",
+   "seconds": 99,
+   "type": "video",
+   "name": "ACR_FrogTape_Flashing_Tape_Landscape_light.mp4"
+  }
+ ]
 }
