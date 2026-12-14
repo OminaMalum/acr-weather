@@ -163,6 +163,20 @@
    "until": "2026-12-20"
   },
   {
+   "file": "media/60_Freeze_Week_Truck_Parts_TV.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Freeze Week Truck Parts TV.png",
+   "until": "2026-12-18"
+  },
+  {
+   "file": "media/61_Freeze_Week_Text_Alerts_TV.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Freeze Week Text Alerts TV.png",
+   "until": "2026-12-20"
+  },
+  {
    "file": "media/47_ACR_80s_Find_Us_On_Your_Feed_1920x1080.mp4",
    "seconds": 20,
    "type": "video",
