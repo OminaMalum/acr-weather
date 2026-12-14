@@ -256,6 +256,13 @@
    "name": "Previously On Heating Season Meme.png"
   },
   {
+   "file": "media/72_ACR_2026_Wrapped_TV_1920x1080.mp4",
+   "seconds": 60,
+   "type": "video",
+   "name": "ACR 2026 Wrapped TV.mp4",
+   "until": "2027-01-10"
+  },
+  {
    "file": "media/31_LG_Graphic_redone.png",
    "seconds": 20,
    "type": "image",

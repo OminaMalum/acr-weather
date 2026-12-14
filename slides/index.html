@@ -33,7 +33,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
 
   if ('serviceWorker' in navigator) { try { navigator.serviceWorker.register('sw.js'); } catch(e){} }
 
-  var cfg = {fade:1, items:[]}, idx = -1, front = document.getElementById('A'), back = document.getElementById('B'), timer = null, guard = null;
+  var cfg = {fade:1, items:[]}, idx = -1, front = document.getElementById('A'), back = document.getElementById('B'), timer = null, guard = null, curFile = null;
 
   function today(){ var d=new Date(); return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2); }
   function live(it){ var t=today(); if (it.off) return false; if (it.start && t < it.start) return false; if (it.until && t > it.until) return false; return true; }
@@ -83,9 +83,12 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
   function show(){
     clearTimeout(timer); clearTimeout(guard);
     var list = liveItems(); if (!list.length) { timer = setTimeout(show, 5000); return; }
-    idx = (idx + 1) % list.length;
-    var it = list[idx];
-    if (!staged || staged.it !== it || !back.contains(staged.el)) stage(it);
+    // continue from the slide that is on screen, even if slides.json was reloaded or items expired
+    var cur = -1; for (var k = 0; k < list.length; k++) if (list[k].file === curFile) { cur = k; break; }
+    idx = (cur >= 0 ? cur + 1 : idx + 1) % list.length;
+    var it = list[idx]; curFile = it.file;
+    // the list is re-read every 10 min, so match the staged slide by file, not by object
+    if (!staged || staged.it.file !== it.file || !back.contains(staged.el)) stage(it);
     var el = staged.el; staged = null;
     var fade = (cfg.fade == null ? 1 : cfg.fade);
     back.style.transitionDuration = fade + 's';
@@ -113,7 +116,7 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
       var done = false;
       function ready(){ if (done) return; done = true; clearTimeout(guard); reveal(); timer = setTimeout(go, it.seconds * 1000); }
       function whenLoaded(){ if (el.decode) el.decode().then(ready, ready); else ready(); }
-      if (el.complete && el.naturalWidth) whenLoaded(); else { el.onload = whenLoaded; el.onerror = go; guard = setTimeout(function(){ if(!done) go(); }, 8000); }
+      if (el.complete && el.naturalWidth) whenLoaded(); else if (el.complete) { go(); } else { el.onload = whenLoaded; el.onerror = go; guard = setTimeout(function(){ if(!done) go(); }, 8000); }
     }
   }
 
