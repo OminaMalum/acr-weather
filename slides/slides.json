@@ -6,7 +6,8 @@
    "file": "media/46_ACR_80s_Mission_Transition_1920x1080.mp4",
    "seconds": 10,
    "type": "video",
-   "name": "ACR_80s_Mission_Transition_1920x1080.mp4"
+   "name": "ACR_80s_Mission_Transition_1920x1080.mp4",
+   "start": "2027-01-04"
   },
   {
    "file": "media/54_ACR_Meme_Christmas_10mm.png",
@@ -14,6 +15,13 @@
    "type": "image",
    "name": "10mm Socket Meme.png",
    "until": "2027-01-03"
+  },
+  {
+   "file": "media/83_Is_It_On_Fire_Meme.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Is It On Fire Meme.png",
+   "start": "2027-01-04"
   },
   {
    "file": "media/52_Christmas_Breakfasts_All_Stores_TV_1920x1080.png",
@@ -58,7 +66,7 @@
    "until": "2027-01-03"
   },
   {
-   "file": "media/74_Defrost_Blog_TV_1920x1080.png",
+   "file": "media/98_Defrost_Blog_Retro_TV.png",
    "seconds": 15,
    "type": "image",
    "name": "Defrost Blog TV.png",
@@ -110,10 +118,11 @@
    "file": "media/48_ACR_80s_Tech_Tip_04_Pump_Oil.mp4",
    "seconds": 15,
    "type": "video",
-   "name": "48_ACR_80s_Tech_Tip_04_Pump_Oil.mp4"
+   "name": "48_ACR_80s_Tech_Tip_04_Pump_Oil.mp4",
+   "start": "2027-01-04"
   },
   {
-   "file": "media/75_Winter_Callback_Tip_01_TV_1920x1080.png",
+   "file": "media/92_Winter_Callback_Tip_01_Retro_TV.png",
    "seconds": 15,
    "type": "image",
    "name": "Winter Callback Tip 01 TV.png",
@@ -126,6 +135,13 @@
    "type": "image",
    "name": "Carrier 1902 Fun Fact.png",
    "until": "2027-01-03"
+  },
+  {
+   "file": "media/86_Fun_Fact_NC_Snow_Record.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "NC Snow Record Fun Fact.png",
+   "start": "2027-01-04"
   },
   {
    "file": "media/08_ACR_Deer_Contest.png",
@@ -149,11 +165,11 @@
    "off": true
   },
   {
-   "file": "media/82_Text_Alerts_TV_1920x1080.png",
+   "file": "media/99_Text_Alerts_Retro_TV.png",
    "seconds": 15,
    "type": "image",
    "name": "Text Alerts TV.png",
-   "start": "2026-12-21"
+   "start": "2027-01-04"
   },
   {
    "file": "media/12_ACR_Milwaukee_forge_TV_1920x1080.mp4",
@@ -184,7 +200,14 @@
    "until": "2027-01-03"
   },
   {
-   "file": "media/76_Winter_Callback_Tip_02_TV_1920x1080.png",
+   "file": "media/87_Fun_Fact_NC_Coldest_Day.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "NC Coldest Day Fun Fact.png",
+   "start": "2027-01-04"
+  },
+  {
+   "file": "media/93_Winter_Callback_Tip_02_Retro_TV.png",
    "seconds": 15,
    "type": "image",
    "name": "Winter Callback Tip 02 TV.png",
@@ -236,10 +259,11 @@
    "file": "media/47_ACR_80s_Find_Us_On_Your_Feed_1920x1080.mp4",
    "seconds": 20,
    "type": "video",
-   "name": "ACR_80s_Find_Us_On_Your_Feed_1920x1080.mp4"
+   "name": "ACR_80s_Find_Us_On_Your_Feed_1920x1080.mp4",
+   "start": "2027-01-04"
   },
   {
-   "file": "media/77_Winter_Callback_Tip_03_TV_1920x1080.png",
+   "file": "media/94_Winter_Callback_Tip_03_Retro_TV.png",
    "seconds": 15,
    "type": "image",
    "name": "Winter Callback Tip 03 TV.png",
@@ -252,6 +276,13 @@
    "type": "image",
    "name": "Worlds Fair 1904 Fun Fact.png",
    "until": "2027-01-03"
+  },
+  {
+   "file": "media/88_Fun_Fact_Theater_Newspaper.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Theater Newspaper Feet Fun Fact.png",
+   "start": "2027-01-04"
   },
   {
    "file": "media/19_ACR_Milwaukee_TV_1_All_Deals_1920x1080.png",
@@ -281,6 +312,13 @@
    "until": "2027-01-03"
   },
   {
+   "file": "media/84_Tech_Resolutions_Meme.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Tech Resolutions Meme.png",
+   "start": "2027-01-04"
+  },
+  {
    "file": "media/25_ACR_Milwaukee_TV_2_Press_Tools_1920x1080.png",
    "seconds": 20,
    "type": "image",
@@ -297,10 +335,11 @@
    "file": "media/49_ACR_80s_Tech_Tip_01_Run_Capacitor.mp4",
    "seconds": 15,
    "type": "video",
-   "name": "49_ACR_80s_Tech_Tip_01_Run_Capacitor.mp4"
+   "name": "49_ACR_80s_Tech_Tip_01_Run_Capacitor.mp4",
+   "start": "2027-01-04"
   },
   {
-   "file": "media/78_Winter_Callback_Tip_04_TV_1920x1080.png",
+   "file": "media/95_Winter_Callback_Tip_04_Retro_TV.png",
    "seconds": 15,
    "type": "image",
    "name": "Winter Callback Tip 04 TV.png",
@@ -315,6 +354,13 @@
    "until": "2027-01-03"
   },
   {
+   "file": "media/89_Fun_Fact_Radio_Cabinet.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Radio Cabinet Cooler Fun Fact.png",
+   "start": "2027-01-04"
+  },
+  {
    "file": "media/27_ACR_Streamline_Milwaukee_Promo_1920x1080.mp4",
    "seconds": 25,
    "type": "video",
@@ -327,6 +373,13 @@
    "type": "image",
    "name": "Previously On Heating Season Meme.png",
    "until": "2027-01-03"
+  },
+  {
+   "file": "media/85_Working_Fine_Yesterday_Meme.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Working Fine Yesterday Meme.png",
+   "start": "2027-01-04"
   },
   {
    "file": "media/72_ACR_2026_Wrapped_TV_1920x1080.mp4",
@@ -362,7 +415,7 @@
    "name": "TV_01_Promo.png"
   },
   {
-   "file": "media/79_Winter_Callback_Tip_05_TV_1920x1080.png",
+   "file": "media/96_Winter_Callback_Tip_05_Retro_TV.png",
    "seconds": 15,
    "type": "image",
    "name": "Winter Callback Tip 05 TV.png",
@@ -375,6 +428,13 @@
    "type": "image",
    "name": "Home Energy 52 Percent Fun Fact.png",
    "until": "2027-01-03"
+  },
+  {
+   "file": "media/90_Fun_Fact_Half_the_Energy.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Half the Energy Fun Fact.png",
+   "start": "2027-01-04"
   },
   {
    "file": "media/35_R410A_Campaign_Motion_16x9_1920x1080.mp4",
@@ -419,10 +479,11 @@
    "file": "media/50_ACR_80s_Tech_Tip_02_Flame_Sensor.mp4",
    "seconds": 15,
    "type": "video",
-   "name": "50_ACR_80s_Tech_Tip_02_Flame_Sensor.mp4"
+   "name": "50_ACR_80s_Tech_Tip_02_Flame_Sensor.mp4",
+   "start": "2027-01-04"
   },
   {
-   "file": "media/80_Winter_Callback_Tip_06_TV_1920x1080.png",
+   "file": "media/97_Winter_Callback_Tip_06_Retro_TV.png",
    "seconds": 15,
    "type": "image",
    "name": "Winter Callback Tip 06 TV.png",
@@ -435,6 +496,13 @@
    "type": "image",
    "name": "NC 144 Degree Swing Fun Fact.png",
    "until": "2027-01-03"
+  },
+  {
+   "file": "media/91_Fun_Fact_100_Million_Homes.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "87 Percent of Homes Fun Fact.png",
+   "start": "2027-01-04"
   },
   {
    "file": "media/39_Thanksgiving_Closed_TV_1672x941.png",
@@ -469,7 +537,8 @@
    "file": "media/51_ACR_80s_Tech_Tip_03_Aux_Heat.mp4",
    "seconds": 15,
    "type": "video",
-   "name": "51_ACR_80s_Tech_Tip_03_Aux_Heat.mp4"
+   "name": "51_ACR_80s_Tech_Tip_03_Aux_Heat.mp4",
+   "start": "2027-01-04"
   }
  ]
 }
