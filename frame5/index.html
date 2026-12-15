@@ -163,6 +163,12 @@ html,body{margin:0;padding:0;background:#00467A;overflow:hidden}
 #stage.e80 #bar .glow{display:none}
 #stage.e80 #crawl .m{font-size:36px!important;text-shadow:0 2px 6px #000}
 #stage.e80 #crawl .m:after{content:"";display:inline-block;width:16px;height:36px;background:#fff;margin-left:12px;vertical-align:-5px;box-shadow:0 0 12px #fff;animation:blink 1s steps(1) infinite}
+#c80{position:absolute;inset:0;background:#05070c url(assets/bg80.jpg) 50% 100%/1100px auto;overflow:hidden}
+#c80:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,12,.82),rgba(5,7,12,.45))}
+#c80 .m{position:absolute;left:0;right:0;top:62px;text-align:center;opacity:0;transition:opacity .8s ease}
+#c80 .m.on{opacity:1}
+#c80 .b{font-family:Expose;font-weight:900;font-size:60px;line-height:1;color:#fff;letter-spacing:1px;text-shadow:0 0 14px rgba(120,205,255,.85),0 3px 8px #000}
+#c80 .s{margin-top:18px;font-family:Expose;font-weight:700;font-size:30px;line-height:1;color:#FFD65A;letter-spacing:3px;text-shadow:0 2px 6px #000}
 @keyframes blink{50%{opacity:0}}
 
 /* ===== Christmas VHS look (class vhs on #stage; ?look=vhs to force) ===== */
@@ -248,6 +254,7 @@ html,body{margin:0;padding:0;background:#00467A;overflow:hidden}
 var TICKER = [
   {text:"Merry Christmas From All of Us at ACR Supply", from:"2026-11-29", until:"2027-01-04"},
   {text:"Closed Christmas Eve and Christmas Day", until:"2026-12-26"},
+  {text:"Closed New Year's Day, Friday Jan 1", from:"2026-12-26", until:"2027-01-02"},
   "Thank You for Choosing ACR Supply",
   "We Appreciate Your Business",
   "8 Stores Across North Carolina, One Team Behind You",
@@ -263,6 +270,7 @@ var LEAVES_UNTIL = "2026-11-29";   /* falling leaves stop the day the Christmas 
 var XMAS_FROM = "2026-11-29";      /* Christmas look A (snow, snow caps, icicles, Christmas card, icy accents) */
 var XMAS_UNTIL = "2027-01-04";     /* first day back to the normal look */
 var E80_FROM = "2026-11-24";       /* 80s look (grid horizon, neon outlines, 80s logo) until the Christmas look starts */
+var E80_UNTIL = "";             /* 80s look comes back after Christmas (Anthony, Dec 15); set a date here when the 50th VHS look takes over */
 /* ================== */
 (function(){
   var stage=document.getElementById('stage');
@@ -278,10 +286,16 @@ var E80_FROM = "2026-11-24";       /* 80s look (grid horizon, neon outlines, 80s
   var today=new Date();var _qd=/[?&]date=(\d{4}-\d\d-\d\d)/.exec(location.search);if(_qd)today=new Date(_qd[1]+'T00:00:00');today.setHours(0,0,0,0);
   var XMAS=today>=new Date(XMAS_FROM+'T00:00:00')&&today<new Date(XMAS_UNTIL+'T00:00:00');
   var _lk=/[?&]look=(\w+)/.exec(location.search);
-  var E80=_lk?_lk[1]==='80s':(!XMAS&&today>=new Date(E80_FROM+'T00:00:00')&&today<new Date(XMAS_FROM+'T00:00:00'));
+  var E80=_lk?_lk[1]==='80s':(!XMAS&&today>=new Date(E80_FROM+'T00:00:00')&&!(today>=new Date(XMAS_FROM+'T00:00:00')&&today<new Date(XMAS_UNTIL+'T00:00:00'))&&(!E80_UNTIL||today<new Date(E80_UNTIL+'T00:00:00')));
   var VHS=_lk?_lk[1]==='vhs':XMAS;   /* VHS Christmas look is the Christmas look (Anthony, Nov 29); ?look=glass shows look A */
   if(VHS){XMAS=false;E80=false;}
   if(E80){stage.classList.add('e80');document.getElementById('logo').src='assets/logo80.png';}
+  if(E80){   /* 80s Thank You card (no pumpkins): neon text on the grid, two messages taking turns */
+    var _o=document.getElementById('tyimg'),_c=document.createElement('div');_c.id='tyimg';
+    _c.innerHTML='<div id="c80"><div class="m on"><div class="b">THANK YOU</div><div class="s">FOR CHOOSING ACR</div></div><div class="m"><div class="b">SERVING YOU</div><div class="s">SINCE 1977</div></div></div>';
+    _o.parentNode.replaceChild(_c,_o);_c.style.cssText='position:absolute;left:0;top:0;width:384px;height:276px';
+    document.getElementById('card').style.background='#05070c';
+    var _m=_c.querySelectorAll('.m'),_mi=0;setInterval(function(){_m[_mi].className='m';_mi=(_mi+1)%_m.length;_m[_mi].className='m on';},6000);}
   if(XMAS){stage.classList.add('xmas');var _ty=document.getElementById('tyimg');_ty.src='assets/christmas-card.gif';document.getElementById('card').style.backgroundImage='url(assets/christmas-card-still.png)';}
   var lines=TICKER.filter(function(t){if(typeof t==='string')return true;
     if(t.from&&today<new Date(t.from+'T00:00:00'))return false;
