@@ -502,7 +502,11 @@ var E80_UNTIL = "";             /* 80s look comes back after Christmas (Anthony,
   /* Seasonal accent: add a date here to turn on orange (class 'thanks'). Off by Anthony's call Nov 16: full white glow + ACR blue. */
   var ACCENT_THANKS_UNTIL='';
   if(ACCENT_THANKS_UNTIL&&today<new Date(ACCENT_THANKS_UNTIL+'T23:59:59'))document.getElementById('stage').classList.add('thanks');
-  setTimeout(function(){location.reload();},RELOAD_HOURS*3600*1000);
+  // Refresh only when the internet is up. Reloading during an outage leaves a dead error page on the TV.
+  function safeReload(){ var x=new XMLHttpRequest(); x.open('GET',location.pathname+'?t='+Date.now()); x.timeout=15000;
+    x.onload=function(){ if(x.status===200) location.reload(); else setTimeout(safeReload,300000); };
+    x.onerror=x.ontimeout=function(){ setTimeout(safeReload,300000); }; x.send(); }
+  setTimeout(safeReload,RELOAD_HOURS*3600*1000);
 })();
 </script>
 </body>

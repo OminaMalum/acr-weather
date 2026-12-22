@@ -1,5 +1,5 @@
 {
- "_how": "Order = play order. seconds = time on screen (videos also stop when they end). Optional: \"start\":\"YYYY-MM-DD\", \"until\":\"YYYY-MM-DD\" (last day shown), \"off\":true to skip.",
+ "_how": "Order = play order. seconds = time on screen (videos also stop when they end). Optional: \"start\":\"YYYY-MM-DD\", \"until\":\"YYYY-MM-DD\" (last day shown), \"off\":true to skip. \"repeat_min\":N = bring this slide back about every N minutes; \"repeat_from\":\"YYYY-MM-DD\" = first day to repeat.",
  "fade": 1.0,
  "items": [
   {
@@ -501,7 +501,8 @@
    "file": "media/45_Furnace_TV_Slide_v2.png",
    "seconds": 20,
    "type": "image",
-   "name": "Furnace TV Slide.png"
+   "name": "Furnace TV Slide.png",
+   "repeat_min": 4
   },
   {
    "file": "media/50_ACR_80s_Tech_Tip_02_Flame_Sensor.mp4",
@@ -544,7 +545,8 @@
    "seconds": 15,
    "type": "image",
    "name": "Closed Christmas TV.png",
-   "until": "2026-12-25"
+   "until": "2026-12-25",
+   "repeat_min": 4
   },
   {
    "file": "media/67_Closed_New_Year_TV_1920x1080.png",
@@ -552,7 +554,9 @@
    "type": "image",
    "name": "Closed New Year TV.png",
    "start": "2026-12-21",
-   "until": "2027-01-01"
+   "until": "2027-01-01",
+   "repeat_min": 4,
+   "repeat_from": "2026-12-26"
   },
   {
    "file": "media/40_FEEL_THE_RUSH_In-Store_Video_light.mp4",

@@ -70,23 +70,46 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
 
   // The next slide is loaded into the hidden layer while the current one plays,
   // so at switch time it is already decoded and buffered and the fade starts instantly.
-  var staged = null;   // {it, el}
+  var staged = null;   // {it, el, rep}
   function freeLayer(layer){ var v = layer.querySelector('video'); if (v) { v.pause(); v.removeAttribute('src'); try{v.load();}catch(e){} } layer.innerHTML = ''; }
-  function stage(it){
+  function stage(it, rep){
     freeLayer(back);
     var el = build(it); back.appendChild(el);
     if (it.type === 'video') { try { el.load(); } catch(e){} }
     else if (el.decode) { el.decode().catch(function(){}); }
-    staged = {it: it, el: el};
+    staged = {it: it, el: el, rep: !!rep};
+  }
+
+  // Slides with "repeat_min": N in slides.json come back about every N minutes on top of the normal order
+  // ("repeat_from": "YYYY-MM-DD" = first day to repeat). Never two repeats in a row, and at least REPEAT_GAP_S apart.
+  var REPEAT_GAP_S = 90, baseFile = null, shown = {}, lastRepeat = 0, lastWasRepeat = true;
+  function repeats(it){ return it.repeat_min > 0 && !(it.repeat_from && today() < it.repeat_from); }
+  function pick(list, aheadSec){
+    var now = Date.now() + (aheadSec || 0) * 1000,   // when the picked slide will be on screen
+        best = null, late = -1, i, it;
+    if (!lastWasRepeat && now - lastRepeat >= REPEAT_GAP_S * 1000) {
+      for (i = 0; i < list.length; i++) { it = list[i];
+        if (!repeats(it) || it.file === curFile) continue;
+        var over = now - (shown[it.file] || 0) - it.repeat_min * 60000;
+        if (over >= 0 && over > late) { best = it; late = over; } }
+      if (best) return {it: best, rep: true};
+    }
+    // normal order, continuing after the last normal slide even if slides.json was reloaded or items expired
+    var cur = -1; for (i = 0; i < list.length; i++) if (list[i].file === baseFile) { cur = i; break; }
+    if (cur < 0) cur = idx;
+    for (i = 1; i <= list.length; i++) { it = list[(cur + i) % list.length]; if (!repeats(it)) return {it: it, rep: false}; }
+    return {it: list[(cur + 1) % list.length], rep: false};   // every slide repeats: just play in order
   }
 
   function show(){
     clearTimeout(timer); clearTimeout(guard);
     var list = liveItems(); if (!list.length) { timer = setTimeout(show, 5000); return; }
-    // continue from the slide that is on screen, even if slides.json was reloaded or items expired
-    var cur = -1; for (var k = 0; k < list.length; k++) if (list[k].file === curFile) { cur = k; break; }
-    idx = (cur >= 0 ? cur + 1 : idx + 1) % list.length;
-    var it = list[idx]; curFile = it.file;
+    // play the slide already loaded behind this one, if it is still in the list; otherwise pick now
+    var n = null, k;
+    if (staged) for (k = 0; k < list.length; k++) if (list[k].file === staged.it.file) { n = {it: list[k], rep: staged.rep}; break; }
+    if (!n) n = pick(list);
+    var it = n.it; curFile = it.file; shown[it.file] = Date.now(); lastWasRepeat = n.rep;
+    if (n.rep) lastRepeat = Date.now(); else { baseFile = it.file; idx = list.indexOf(it); }
     // the list is re-read every 10 min, so match the staged slide by file, not by object
     if (!staged || staged.it.file !== it.file || !back.contains(staged.el)) stage(it);
     var el = staged.el; staged = null;
@@ -97,9 +120,9 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
     function reveal(){
       back.classList.add('on'); front.classList.remove('on');
       var t = front; front = back; back = t;
-      log((idx+1)+'/'+list.length+' '+it.file+' '+it.seconds+'s');
+      log((lastWasRepeat?'repeat ':(idx+1)+'/'+list.length+' ')+it.file+' '+it.seconds+'s');
       // after the fade: free the old slide, then load the next one behind this one
-      setTimeout(function(){ if (!back.classList.contains('on')) { var l = liveItems(); if (l.length) stage(l[(idx + 1) % l.length]); } }, fade*1000 + 150);
+      setTimeout(function(){ if (!back.classList.contains('on')) { var l = liveItems(); if (l.length) { var p = pick(l, it.seconds); stage(p.it, p.rep); } } }, fade*1000 + 150);
     }
     if (it.type === 'video') {
       var started = false;
@@ -122,7 +145,11 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
 
   loadList(show);
   setInterval(function(){ loadList(); }, RELOAD_LIST_MIN * 60000);
-  setTimeout(function(){ location.reload(); }, RELOAD_PAGE_HOURS * 3600000);
+  // Refresh only when the internet is up. Reloading during an outage leaves a dead error page on the TV.
+  function safeReload(){ var x=new XMLHttpRequest(); x.open('GET',location.pathname+'?t='+Date.now()); x.timeout=15000;
+    x.onload=function(){ if(x.status===200) location.reload(); else setTimeout(safeReload,300000); };
+    x.onerror=x.ontimeout=function(){ setTimeout(safeReload,300000); }; x.send(); }
+  setTimeout(safeReload, RELOAD_PAGE_HOURS * 3600000);
 })();
 </script>
 <script src="santa.js"></script>
