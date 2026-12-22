@@ -360,6 +360,13 @@
    "name": "ACR_Blog_Promo_TV_1920x1080.mp4"
   },
   {
+   "file": "media/107_Milwaukee_M12_Press_Kit_Simple_1920x1080.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Milwaukee M12 Press Kit Simple.png",
+   "until": "2027-01-31"
+  },
+  {
    "file": "media/49_ACR_80s_Tech_Tip_01_Run_Capacitor.mp4",
    "seconds": 15,
    "type": "video",
