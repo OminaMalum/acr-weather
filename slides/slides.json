@@ -313,10 +313,10 @@
    "start": "2027-01-04"
   },
   {
-   "file": "media/19_ACR_Milwaukee_TV_1_All_Deals_1920x1080.png",
+   "file": "media/106_Milwaukee_Combo_Simple_1920x1080.png",
    "seconds": 20,
    "type": "image",
-   "name": "ACR_Milwaukee_TV_1_All_Deals_1920x1080.png",
+   "name": "Milwaukee Combo Simple.png",
    "until": "2027-01-31"
   },
   {
@@ -498,10 +498,10 @@
    "off": true
   },
   {
-   "file": "media/45_Furnace_TV_Slide_v2.png",
+   "file": "media/105_Surplus_Furnaces_Simple_1920x1080.png",
    "seconds": 20,
    "type": "image",
-   "name": "Furnace TV Slide.png",
+   "name": "Surplus Furnaces Simple.png",
    "repeat_min": 4
   },
   {
