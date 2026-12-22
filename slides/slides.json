@@ -1,5 +1,5 @@
 {
- "_how": "Order = play order. seconds = time on screen (videos also stop when they end). Optional: \"start\":\"YYYY-MM-DD\", \"until\":\"YYYY-MM-DD\" (last day shown), \"off\":true to skip. \"repeat_min\":N = bring this slide back about every N minutes; \"repeat_from\":\"YYYY-MM-DD\" = first day to repeat.",
+ "_how": "Order = play order. seconds = time on screen (videos also stop when they end). Optional: \"start\":\"YYYY-MM-DD\", \"until\":\"YYYY-MM-DD\" (last day shown), \"off\":true to skip. \"repeat_min\":N = bring this slide back about every N minutes; \"repeat_from\":\"YYYY-MM-DD\" = first day to repeat. type \"freeze\" = live slide that only shows when tonight's forecast low is 28 or below near a store.",
  "fade": 1.0,
  "items": [
   {
@@ -92,7 +92,15 @@
    "type": "image",
    "name": "Defrost Blog TV.png",
    "start": "2027-01-05",
-   "until": "2027-01-31"
+   "until": "2027-02-28"
+  },
+  {
+   "file": "live:freeze",
+   "seconds": 15,
+   "type": "freeze",
+   "name": "Hard Freeze Tonight (live)",
+   "until": "2027-04-15",
+   "repeat_min": 8
   },
   {
    "file": "media/73_Copper_and_Plenum_Wire_50_Off_TV_1920x1080.png",
@@ -122,6 +130,14 @@
    "name": "Quizzes of the Week Dec 2026.mp4"
   },
   {
+   "file": "media/115_Bumped_the_Switch_Meme.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Bumped the Switch Meme.png",
+   "start": "2027-02-01",
+   "until": "2027-02-28"
+  },
+  {
    "file": "media/06_Monitor_Raleigh_Tree_90s_1920x1080.png",
    "seconds": 20,
    "type": "image",
@@ -148,7 +164,7 @@
    "type": "image",
    "name": "Winter Callback Tip 01 TV.png",
    "start": "2027-01-04",
-   "until": "2027-01-31"
+   "until": "2027-02-28"
   },
   {
    "file": "media/58_ACR_Fun_Fact_1902_Carrier.png",
@@ -240,7 +256,7 @@
    "type": "image",
    "name": "Winter Callback Tip 02 TV.png",
    "start": "2027-01-04",
-   "until": "2027-01-31"
+   "until": "2027-02-28"
   },
   {
    "file": "media/15_410A_Gas_Packs_Promo_1920x1080.mp4",
@@ -296,7 +312,7 @@
    "type": "image",
    "name": "Winter Callback Tip 03 TV.png",
    "start": "2027-01-04",
-   "until": "2027-01-31"
+   "until": "2027-02-28"
   },
   {
    "file": "media/60_ACR_Fun_Fact_1904_Worlds_Fair.png",
@@ -320,10 +336,10 @@
    "until": "2027-01-31"
   },
   {
-   "file": "media/20_ACR_Birthdays_Dec16-31_1920x1080.mp4",
+   "file": "media/20_ACR_Birthdays_Dec16-31_Christmas_1920x1080.mp4",
    "seconds": 44,
    "type": "video",
-   "name": "ACR_Birthdays_Dec16-31_1920x1080.mp4"
+   "name": "Birthdays Dec 16-31 Christmas.mp4"
   },
   {
    "file": "media/21_ACR_Deer_Contest.png",
@@ -360,6 +376,14 @@
    "name": "ACR_Blog_Promo_TV_1920x1080.mp4"
   },
   {
+   "file": "media/112_David_Crosthwait_Fun_Fact.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "David Crosthwait Fun Fact.png",
+   "start": "2027-02-01",
+   "until": "2027-02-28"
+  },
+  {
    "file": "media/107_Milwaukee_M12_Press_Kit_Simple_1920x1080.png",
    "seconds": 20,
    "type": "image",
@@ -379,7 +403,7 @@
    "type": "image",
    "name": "Winter Callback Tip 04 TV.png",
    "start": "2027-01-04",
-   "until": "2027-01-31"
+   "until": "2027-02-28"
   },
   {
    "file": "media/61_ACR_Fun_Fact_1947_Window_Units.png",
@@ -450,12 +474,20 @@
    "name": "Commercial 410A Simple.png"
   },
   {
+   "file": "media/111_Frederick_Jones_Fun_Fact.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Frederick Jones Fun Fact.png",
+   "start": "2027-02-01",
+   "until": "2027-02-28"
+  },
+  {
    "file": "media/96_Winter_Callback_Tip_05_Retro_TV.png",
    "seconds": 15,
    "type": "image",
    "name": "Winter Callback Tip 05 TV.png",
    "start": "2027-01-04",
-   "until": "2027-01-31"
+   "until": "2027-02-28"
   },
   {
    "file": "media/62_ACR_Fun_Fact_52_Percent_Home_Energy.png",
@@ -498,6 +530,22 @@
    "until": "2027-03-19"
   },
   {
+   "file": "media/113_Groundhog_Day_Meme.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Groundhog Day Meme.png",
+   "start": "2027-01-28",
+   "until": "2027-02-02"
+  },
+  {
+   "file": "media/114_Valentine_Filter_Meme.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Valentine Filter Meme.png",
+   "start": "2027-02-03",
+   "until": "2027-02-14"
+  },
+  {
    "file": "media/38_BSG_Counter_Days_2026_TV_Slide_1920x1080.png",
    "seconds": 20,
    "type": "image",
@@ -512,6 +560,14 @@
    "repeat_min": 4
   },
   {
+   "file": "media/110_Alice_Parker_Fun_Fact.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Alice Parker Fun Fact.png",
+   "start": "2027-02-01",
+   "until": "2027-02-28"
+  },
+  {
    "file": "media/50_ACR_80s_Tech_Tip_02_Flame_Sensor.mp4",
    "seconds": 15,
    "type": "video",
@@ -524,7 +580,7 @@
    "type": "image",
    "name": "Winter Callback Tip 06 TV.png",
    "start": "2027-01-04",
-   "until": "2027-01-31"
+   "until": "2027-02-28"
   },
   {
    "file": "media/63_ACR_Fun_Fact_NC_144_Degree_Swing.png",
