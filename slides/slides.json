@@ -3,10 +3,10 @@
  "fade": 1.0,
  "items": [
   {
-   "file": "media/46_ACR_80s_Mission_Transition_1920x1080.mp4",
-   "seconds": 10,
+   "file": "media/117_50th_Stinger_1977.mp4",
+   "seconds": 8,
    "type": "video",
-   "name": "ACR_80s_Mission_Transition_1920x1080.mp4",
+   "name": "50th Stinger.mp4",
    "start": "2027-01-04"
   },
   {
@@ -25,7 +25,7 @@
    "until": "2027-01-03"
   },
   {
-   "file": "media/83_Is_It_On_Fire_Meme.png",
+   "file": "media/118_Is_It_On_Fire_Meme_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "Is It On Fire Meme.png",
@@ -95,10 +95,10 @@
    "until": "2027-01-03"
   },
   {
-   "file": "media/98_Defrost_Blog_Retro_TV.png",
+   "file": "media/119_Defrost_Blog_1977.png",
    "seconds": 15,
    "type": "image",
-   "name": "Defrost Blog TV.png",
+   "name": "Defrost Blog.png",
    "start": "2027-01-05",
    "until": "2027-02-28"
   },
@@ -135,10 +135,18 @@
    "file": "media/57_ACR_Supply_Quizzes_of_the_Week_Dec2026_1920x1080.mp4",
    "seconds": 60,
    "type": "video",
-   "name": "Quizzes of the Week Dec 2026.mp4"
+   "name": "Quizzes of the Week Dec 2026.mp4",
+   "until": "2027-01-03"
   },
   {
-   "file": "media/115_Bumped_the_Switch_Meme.png",
+   "file": "media/146_Quizzes_of_the_Week_1977.mp4",
+   "seconds": 60,
+   "type": "video",
+   "name": "Quizzes of the Week.mp4",
+   "start": "2027-01-04"
+  },
+  {
+   "file": "media/120_Bumped_the_Switch_Meme_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "Bumped the Switch Meme.png",
@@ -160,17 +168,17 @@
    "until": "2027-01-31"
   },
   {
-   "file": "media/48_ACR_80s_Tech_Tip_04_Pump_Oil.mp4",
-   "seconds": 15,
-   "type": "video",
-   "name": "48_ACR_80s_Tech_Tip_04_Pump_Oil.mp4",
+   "file": "media/121_Tech_Tip_04_1977.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Tech Tip 04.png",
    "start": "2027-01-04"
   },
   {
-   "file": "media/92_Winter_Callback_Tip_01_Retro_TV.png",
+   "file": "media/122_Winter_Callback_Tip_01_1977.png",
    "seconds": 15,
    "type": "image",
-   "name": "Winter Callback Tip 01 TV.png",
+   "name": "Winter Callback Tip 01.png",
    "start": "2027-01-04",
    "until": "2027-02-28"
   },
@@ -182,7 +190,7 @@
    "until": "2027-01-03"
   },
   {
-   "file": "media/86_Fun_Fact_NC_Snow_Record.png",
+   "file": "media/123_NC_Snow_Record_Fun_Fact_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "NC Snow Record Fun Fact.png",
@@ -224,10 +232,10 @@
    "off": true
   },
   {
-   "file": "media/99_Text_Alerts_Retro_TV.png",
+   "file": "media/124_Text_Alerts_1977.png",
    "seconds": 15,
    "type": "image",
-   "name": "Text Alerts TV.png",
+   "name": "Text Alerts.png",
    "start": "2027-01-04"
   },
   {
@@ -236,6 +244,13 @@
    "type": "video",
    "name": "ACR_Milwaukee_forge_TV_1920x1080.mp4",
    "until": "2027-01-31"
+  },
+  {
+   "file": "media/150_We_Opened_in_1977.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "We Opened in 1977.png",
+   "start": "2027-01-04"
   },
   {
    "file": "media/13_ACR_Milwaukee_TV_3_M18_Tools_1920x1080.png",
@@ -259,17 +274,17 @@
    "until": "2027-01-03"
   },
   {
-   "file": "media/87_Fun_Fact_NC_Coldest_Day.png",
+   "file": "media/125_NC_Coldest_Day_Fun_Fact_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "NC Coldest Day Fun Fact.png",
    "start": "2027-01-04"
   },
   {
-   "file": "media/93_Winter_Callback_Tip_02_Retro_TV.png",
+   "file": "media/126_Winter_Callback_Tip_02_1977.png",
    "seconds": 15,
    "type": "image",
-   "name": "Winter Callback Tip 02 TV.png",
+   "name": "Winter Callback Tip 02.png",
    "start": "2027-01-04",
    "until": "2027-02-28"
   },
@@ -315,17 +330,17 @@
    "until": "2027-01-31"
   },
   {
-   "file": "media/47_ACR_80s_Find_Us_On_Your_Feed_1920x1080.mp4",
-   "seconds": 20,
-   "type": "video",
-   "name": "ACR_80s_Find_Us_On_Your_Feed_1920x1080.mp4",
+   "file": "media/127_Find_Us_On_Your_Feed_1977.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Find Us On Your Feed.png",
    "start": "2027-01-04"
   },
   {
-   "file": "media/94_Winter_Callback_Tip_03_Retro_TV.png",
+   "file": "media/128_Winter_Callback_Tip_03_1977.png",
    "seconds": 15,
    "type": "image",
-   "name": "Winter Callback Tip 03 TV.png",
+   "name": "Winter Callback Tip 03.png",
    "start": "2027-01-04",
    "until": "2027-02-28"
   },
@@ -337,7 +352,7 @@
    "until": "2027-01-03"
   },
   {
-   "file": "media/88_Fun_Fact_Theater_Newspaper.png",
+   "file": "media/129_Theater_Newspaper_Feet_Fun_Fact_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "Theater Newspaper Feet Fun Fact.png",
@@ -354,7 +369,15 @@
    "file": "media/20_ACR_Birthdays_Jan1-15_Retro_3D_1920x1080.mp4",
    "seconds": 8,
    "type": "video",
-   "name": "Birthdays Jan 1-15 Retro 3D.mp4"
+   "name": "Birthdays Jan 1-15 Retro 3D.mp4",
+   "until": "2027-01-03"
+  },
+  {
+   "file": "media/154_Birthdays_Jan_1-15_1977.mp4",
+   "seconds": 8,
+   "type": "video",
+   "name": "Birthdays Jan 1-15.mp4",
+   "start": "2027-01-04"
   },
   {
    "file": "media/21_ACR_Deer_Contest.png",
@@ -371,7 +394,7 @@
    "until": "2027-01-03"
   },
   {
-   "file": "media/84_Tech_Resolutions_Meme.png",
+   "file": "media/130_Tech_Resolutions_Meme_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "Tech Resolutions Meme.png",
@@ -385,13 +408,28 @@
    "until": "2027-01-31"
   },
   {
+   "file": "media/151_His_First_Desk_Was_a_Door_1977.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "His First Desk Was a Door.png",
+   "start": "2027-01-04"
+  },
+  {
    "file": "media/26_ACR_Blog_Promo_TV_1920x1080.mp4",
    "seconds": 23,
    "type": "video",
-   "name": "ACR_Blog_Promo_TV_1920x1080.mp4"
+   "name": "ACR_Blog_Promo_TV_1920x1080.mp4",
+   "until": "2027-01-03"
   },
   {
-   "file": "media/112_David_Crosthwait_Fun_Fact.png",
+   "file": "media/147_ACR_Blog_1977.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "ACR Blog.png",
+   "start": "2027-01-04"
+  },
+  {
+   "file": "media/131_David_Crosthwait_Fun_Fact_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "David Crosthwait Fun Fact.png",
@@ -406,17 +444,17 @@
    "until": "2027-01-31"
   },
   {
-   "file": "media/49_ACR_80s_Tech_Tip_01_Run_Capacitor.mp4",
-   "seconds": 15,
-   "type": "video",
-   "name": "49_ACR_80s_Tech_Tip_01_Run_Capacitor.mp4",
+   "file": "media/132_Tech_Tip_01_1977.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Tech Tip 01.png",
    "start": "2027-01-04"
   },
   {
-   "file": "media/95_Winter_Callback_Tip_04_Retro_TV.png",
+   "file": "media/133_Winter_Callback_Tip_04_1977.png",
    "seconds": 15,
    "type": "image",
-   "name": "Winter Callback Tip 04 TV.png",
+   "name": "Winter Callback Tip 04.png",
    "start": "2027-01-04",
    "until": "2027-02-28"
   },
@@ -428,7 +466,7 @@
    "until": "2027-01-03"
   },
   {
-   "file": "media/89_Fun_Fact_Radio_Cabinet.png",
+   "file": "media/134_Radio_Cabinet_Cooler_Fun_Fact_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "Radio Cabinet Cooler Fun Fact.png",
@@ -442,6 +480,13 @@
    "until": "2026-12-31"
   },
   {
+   "file": "media/149_Our_Mission_1977.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Our Mission.png",
+   "start": "2027-01-04"
+  },
+  {
    "file": "media/56_ACR_Meme_Previously_On_Heating_Season.png",
    "seconds": 15,
    "type": "image",
@@ -449,7 +494,7 @@
    "until": "2027-01-03"
   },
   {
-   "file": "media/85_Working_Fine_Yesterday_Meme.png",
+   "file": "media/135_Working_Fine_Yesterday_Meme_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "Working Fine Yesterday Meme.png",
@@ -467,6 +512,13 @@
    "seconds": 20,
    "type": "image",
    "name": "LG ArtCool Simple.png"
+  },
+  {
+   "file": "media/153_Like_Father_Like_Son_1977.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Like Father Like Son.png",
+   "start": "2027-01-04"
   },
   {
    "file": "media/32_Video_88efa417.mp4",
@@ -489,7 +541,7 @@
    "name": "Commercial 410A Simple.png"
   },
   {
-   "file": "media/111_Frederick_Jones_Fun_Fact.png",
+   "file": "media/136_Frederick_Jones_Fun_Fact_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "Frederick Jones Fun Fact.png",
@@ -497,10 +549,10 @@
    "until": "2027-02-28"
   },
   {
-   "file": "media/96_Winter_Callback_Tip_05_Retro_TV.png",
+   "file": "media/137_Winter_Callback_Tip_05_1977.png",
    "seconds": 15,
    "type": "image",
-   "name": "Winter Callback Tip 05 TV.png",
+   "name": "Winter Callback Tip 05.png",
    "start": "2027-01-04",
    "until": "2027-02-28"
   },
@@ -512,7 +564,7 @@
    "until": "2027-01-03"
   },
   {
-   "file": "media/90_Fun_Fact_Half_the_Energy.png",
+   "file": "media/138_Half_the_Energy_Fun_Fact_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "Half the Energy Fun Fact.png",
@@ -528,7 +580,15 @@
    "file": "media/53_ACR_Deer_Contest_November_Winner_Mike_Cromer_1920x1080.png",
    "seconds": 17,
    "type": "image",
-   "name": "ACR_Deer_Contest_November_Winner_Mike_Cromer_1920x1080.png"
+   "name": "ACR_Deer_Contest_November_Winner_Mike_Cromer_1920x1080.png",
+   "until": "2027-01-03"
+  },
+  {
+   "file": "media/148_Deer_Contest_November_Winner_1977.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "Deer Contest November Winner.png",
+   "start": "2027-01-04"
   },
   {
    "file": "media/37_LG_Training_Days_Landscape_1920x1080_Nov16.png",
@@ -545,7 +605,7 @@
    "until": "2027-03-19"
   },
   {
-   "file": "media/113_Groundhog_Day_Meme.png",
+   "file": "media/139_Groundhog_Day_Meme_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "Groundhog Day Meme.png",
@@ -553,7 +613,7 @@
    "until": "2027-02-02"
   },
   {
-   "file": "media/114_Valentine_Filter_Meme.png",
+   "file": "media/140_Valentine_Filter_Meme_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "Valentine Filter Meme.png",
@@ -575,7 +635,7 @@
    "repeat_min": 4
   },
   {
-   "file": "media/110_Alice_Parker_Fun_Fact.png",
+   "file": "media/141_Alice_Parker_Fun_Fact_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "Alice Parker Fun Fact.png",
@@ -583,17 +643,17 @@
    "until": "2027-02-28"
   },
   {
-   "file": "media/50_ACR_80s_Tech_Tip_02_Flame_Sensor.mp4",
-   "seconds": 15,
-   "type": "video",
-   "name": "50_ACR_80s_Tech_Tip_02_Flame_Sensor.mp4",
+   "file": "media/142_Tech_Tip_02_1977.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Tech Tip 02.png",
    "start": "2027-01-04"
   },
   {
-   "file": "media/97_Winter_Callback_Tip_06_Retro_TV.png",
+   "file": "media/143_Winter_Callback_Tip_06_1977.png",
    "seconds": 15,
    "type": "image",
-   "name": "Winter Callback Tip 06 TV.png",
+   "name": "Winter Callback Tip 06.png",
    "start": "2027-01-04",
    "until": "2027-02-28"
   },
@@ -605,7 +665,7 @@
    "until": "2027-01-03"
   },
   {
-   "file": "media/91_Fun_Fact_100_Million_Homes.png",
+   "file": "media/144_87_Percent_of_Homes_Fun_Fact_1977.png",
    "seconds": 15,
    "type": "image",
    "name": "87 Percent of Homes Fun Fact.png",
@@ -644,10 +704,17 @@
    "until": "2026-12-31"
   },
   {
-   "file": "media/51_ACR_80s_Tech_Tip_03_Aux_Heat.mp4",
+   "file": "media/152_1977_Prices.png",
    "seconds": 15,
-   "type": "video",
-   "name": "51_ACR_80s_Tech_Tip_03_Aux_Heat.mp4",
+   "type": "image",
+   "name": "1977 Prices.png",
+   "start": "2027-01-04"
+  },
+  {
+   "file": "media/145_Tech_Tip_03_1977.png",
+   "seconds": 20,
+   "type": "image",
+   "name": "Tech Tip 03.png",
    "start": "2027-01-04"
   }
  ]

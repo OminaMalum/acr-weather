@@ -223,12 +223,45 @@ html,body{margin:0;padding:0;background:#00467A;overflow:hidden}
 #vcard .sub{margin-top:14px;font-family:Expose;font-weight:900;font-size:29px;line-height:1;color:#fff;letter-spacing:1px;text-shadow:-2px 0 #e63946,2px 0 #2ecc71}
 #vcard.glitch .msg.on{transform:translateX(9px) skewX(-8deg);filter:blur(.6px)}
 #vcard.glitch .bg{transform:translateY(-6px)}
+
+/* ===== 1977 look for the 50th (class s77 on #stage; ?look=77 to preview). Dated by S77_FROM in CONFIG ===== */
+@font-face{font-family:AG;src:url(assets/texgyreadventor-bold.otf) format("opentype");font-display:block}
+#st77{display:none}
+#stage.s77{background:#F6ECD8}
+#stage.s77 .blob,#stage.s77 #grain,#stage.s77 #leaves,#stage.s77 #plate,#stage.s77 #credit,#stage.s77 #snowfx{display:none}
+#stage.s77 #st77{display:block;position:absolute;left:0;top:1008px;width:1920px;height:72px;
+  background:linear-gradient(180deg,#0B3A66 0 12px,#006EB7 12px 24px,#62B5E5 24px 36px,#EDAE2B 36px 48px,#E2711D 48px 60px,#DA3D3D 60px 72px)}
+#stage.s77 .glass{background:#211713!important;border:0;box-shadow:0 10px 26px rgba(60,35,10,.28)!important}
+#stage.s77 .glass:after{display:none}
+#stage.s77 #bar{left:400px;width:1082px;top:872px!important;height:122px!important;border-radius:0!important;background:none!important;box-shadow:none!important}
+#stage.s77 #bar .glow{display:none}
+#stage.s77 #tick{left:0;right:0;height:122px!important;-webkit-mask-image:none;mask-image:none}
+#stage.s77 #crawl{height:122px!important}
+#stage.s77 #crawl .m{font-family:AG;font-size:42px!important;letter-spacing:-1.7px;color:#211713!important;text-shadow:none}
+#stage.s77 #logo{left:40px!important;top:880px!important;width:334px!important}
+#stage.s77 #clock{border-radius:16px;padding:0 24px;font-family:AG;font-size:34px;letter-spacing:-1px;color:#F6ECD8!important;text-transform:none}
+#stage.s77 #clock .d{color:#EDAE2B!important}
+#stage.s77 #cardwrap{border-radius:26px}
+#stage.s77 #card{left:10px;top:6px;background:#006EB7}
+#stage.s77 #wx{background:#006EB7;color:#F6ECD8}
+#stage.s77 #wxDots{display:none}
+#stage.s77 #wxStore{font-family:AG;font-size:38px;letter-spacing:-1.6px;font-weight:400}
+#stage.s77 #wxTemp{font-family:AG;font-size:108px;letter-spacing:-5px;font-weight:400;text-shadow:none}
+#stage.s77 #wxSky{color:#F6ECD8;font-family:Expose;font-size:28px}
+#stage.s77 #wxBot{background:#0B3A66;letter-spacing:0;font-size:28px}
+#stage.s77 #wxBot span:last-child{color:#F2C14E}
+#c77{position:absolute;inset:0;background:#F6ECD8;color:#211713;overflow:hidden}
+#c77:after{content:"";position:absolute;left:0;right:0;bottom:0;height:60px;background:linear-gradient(180deg,#0B3A66 0 10px,#006EB7 10px 20px,#62B5E5 20px 30px,#EDAE2B 30px 40px,#E2711D 40px 50px,#DA3D3D 50px 60px)}
+#c77 .m{position:absolute;left:24px;right:10px;top:26px;opacity:0;transition:opacity .8s ease;font-family:AG;letter-spacing:-.05em;line-height:.95;font-size:62px}
+#c77 .m.on{opacity:1}
+#c77 .m small{display:block;margin-top:14px;font-size:33px;letter-spacing:-.04em}
 </style>
 </head>
 <body>
 <div id="stage">
   <div class="blob" id="b1"></div><div class="blob" id="b2"></div><div class="blob" id="b3"></div>
   <canvas id="leaves" width="1920" height="1080"></canvas>
+  <div id="st77"></div>
   <div class="glass" id="plate"></div>
   <img id="logo" src="assets/acr-logo-color.png" alt="ACR Supply Co.">
   <div id="credit">SINCE 1977</div>
@@ -271,6 +304,8 @@ var XMAS_FROM = "2026-11-29";      /* Christmas look A (snow, snow caps, icicles
 var XMAS_UNTIL = "2027-01-04";     /* first day back to the normal look */
 var E80_FROM = "2026-11-24";       /* 80s look (grid horizon, neon outlines, 80s logo) until the Christmas look starts */
 var E80_UNTIL = "";             /* 80s look comes back after Christmas (Anthony, Dec 15); set a date here when the 50th VHS look takes over */
+var S77_FROM = "2027-01-04";               /* 1977 look for the 50th: first day on the TVs, YYYY-MM-DD. Empty = off */
+var S77_UNTIL = "";                /* first day after it. Empty = no end */
 /* ================== */
 (function(){
   var stage=document.getElementById('stage');
@@ -289,6 +324,12 @@ var E80_UNTIL = "";             /* 80s look comes back after Christmas (Anthony,
   var E80=_lk?_lk[1]==='80s':(!XMAS&&today>=new Date(E80_FROM+'T00:00:00')&&!(today>=new Date(XMAS_FROM+'T00:00:00')&&today<new Date(XMAS_UNTIL+'T00:00:00'))&&(!E80_UNTIL||today<new Date(E80_UNTIL+'T00:00:00')));
   var VHS=_lk?_lk[1]==='vhs':XMAS;   /* VHS Christmas look is the Christmas look (Anthony, Nov 29); ?look=glass shows look A */
   if(VHS){XMAS=false;E80=false;}
+  var S77=_lk?_lk[1]==='77':(!VHS&&!!S77_FROM&&today>=new Date(S77_FROM+'T00:00:00')&&(!S77_UNTIL||today<new Date(S77_UNTIL+'T00:00:00')));
+  if(S77){XMAS=false;E80=false;stage.classList.add('s77');
+    var _o7=document.getElementById('tyimg'),_c7=document.createElement('div');_c7.id='tyimg';
+    _c7.innerHTML='<div id="c77"><div class="m on">Thank<br>you.<small>For choosing ACR</small></div><div class="m">Since<br>1977.<small>And still here for you</small></div></div>';
+    _o7.parentNode.replaceChild(_c7,_o7);_c7.style.cssText='position:absolute;left:0;top:0;width:384px;height:280px';
+    var _m7=_c7.querySelectorAll('.m'),_i7=0;setInterval(function(){_m7[_i7].className='m';_i7=(_i7+1)%_m7.length;_m7[_i7].className='m on';},6000);}
   if(E80){stage.classList.add('e80');document.getElementById('logo').src='assets/logo80.png';}
   if(E80){   /* 80s Thank You card (no pumpkins): neon text on the grid, two messages taking turns */
     var _o=document.getElementById('tyimg'),_c=document.createElement('div');_c.id='tyimg';
@@ -422,7 +463,7 @@ var E80_UNTIL = "";             /* 80s look comes back after Christmas (Anthony,
   })();
   /* ===== falling leaves (behind the glass) ===== */
   (function(){
-    if(E80||(LEAVES_UNTIL&&today>=new Date(LEAVES_UNTIL+'T00:00:00')))return;
+    if(E80||S77||(LEAVES_UNTIL&&today>=new Date(LEAVES_UNTIL+'T00:00:00')))return;
     var cv=document.getElementById('leaves'),cx=cv.getContext('2d');
     var P=[50,0,58,18,70,10,67,33,88,24,81,40,99,45,83,57,90,68,67,63,64,74,54,63,53,88,47,88,46,63,36,74,33,63,10,68,17,57,1,45,19,40,12,24,33,33,30,10,42,18];
     var COLS=['#F7941D','#FFA53D','#E8692A','#F2B33D','#C9502A'];

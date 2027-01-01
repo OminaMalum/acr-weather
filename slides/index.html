@@ -12,6 +12,7 @@
 -->
 <style>
 @font-face{font-family:FzA;src:url(Anton.ttf)}
+@font-face{font-family:AG;src:url(../frame5/assets/texgyreadventor-bold.otf)}
 @font-face{font-family:FzE;font-weight:700;src:url(../assets/Expose-Bold.woff2)}
 html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hidden}
 .layer{position:absolute;inset:0;opacity:0;transition-property:opacity;transition-timing-function:ease-in-out;will-change:opacity;transform:translateZ(0);backface-visibility:hidden}
@@ -60,6 +61,20 @@ html,body{margin:0;padding:0;width:100%;height:100%;background:#000;overflow:hid
       g += '<rect x="' + (x + 10) + '" y="' + y + '" width="' + (W - 20) + '" height="' + H + '" rx="22" fill="#fff"/>' +
         '<text x="' + cx + '" y="' + (y + 76) + '" font-size="58" font-weight="700" font-family="FzE" fill="#0B2A4A">' + s[0] + '</text>' +
         '<text x="' + cx + '" y="' + (y + H - (rows > 1 ? 28 : 90)) + '" font-size="' + (rows > 1 ? 160 : 270) + '" font-family="FzA" fill="#006EB7">' + s[1] + '\u00B0</text>'; });
+    if (today() >= '2027-01-04') {   // 1977 look for the 50th
+      g = ''; var C = ['#0B3A66','#006EB7','#62B5E5','#EDAE2B','#E2711D','#DA3D3D'], bar = '';
+      L.forEach(function(s, i){ var x = 80 + (i % 4) * W, y = 300 + Math.floor(i / 4) * 262, h = rows > 1 ? 244 : 480, cx = x + W / 2;
+        g += '<rect x="' + (x + 10) + '" y="' + y + '" width="' + (W - 20) + '" height="' + h + '" rx="26" fill="#F6ECD8"/>' +
+          '<text x="' + cx + '" y="' + (y + 72) + '" font-size="54" font-family="AG" letter-spacing="-2.5" fill="#211713">' + s[0] + '</text>' +
+          '<text x="' + (cx + 12) + '" y="' + (y + h - (rows > 1 ? 26 : 100)) + '" font-size="' + (rows > 1 ? 170 : 270) + '" font-family="AG" letter-spacing="-8" fill="#006EB7">' + s[1] + '\u00B0</text>'; });
+      ['#62B5E5','#F6ECD8','#EDAE2B','#E2711D'].forEach(function(c, k){ bar += '<rect x="0" y="' + (832 + k * 14) + '" width="1920" height="15" fill="' + c + '"/>'; });
+      el.innerHTML = '<svg viewBox="0 0 1920 1080" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" text-anchor="middle" style="position:absolute;inset:0"><rect width="1920" height="1080" fill="#0B3A66"/>' +
+        '<text x="80" y="218" text-anchor="start" font-size="186" font-family="AG" letter-spacing="-10" fill="#F6ECD8">Hard freeze tonight.</text>' + g + bar +
+        '<rect y="888" width="1920" height="192" fill="#F6ECD8"/><text x="86" y="980" text-anchor="start" font-size="76" font-family="AG" letter-spacing="-4" fill="#211713">Stock the truck before you go.</text>' +
+        '<text x="88" y="1040" text-anchor="start" font-size="36" font-weight="700" font-family="FzE" fill="#211713">Forecast low, National Weather Service</text>' +
+        '<image href="../frame5/assets/acr-logo-color.png" x="1490" y="920" width="340" height="125"/></svg>';
+      return el;
+    }
     el.innerHTML = '<svg viewBox="0 0 1920 1080" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" text-anchor="middle" style="position:absolute;inset:0">' +
       '<defs><linearGradient id="fz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A7FCC"/><stop offset="1" stop-color="#003A66"/></linearGradient></defs><rect width="1920" height="1080" fill="url(#fz)"/>' +
       '<text x="960" y="255" font-size="215" font-family="FzA" fill="#fff" textLength="1720" lengthAdjust="spacingAndGlyphs">HARD FREEZE TONIGHT</text>' + g +
