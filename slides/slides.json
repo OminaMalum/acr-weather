@@ -32,6 +32,14 @@
    "start": "2027-01-04"
   },
   {
+   "file": "media/168_Price_Check_Dozen_Eggs.mp4",
+   "seconds": 15,
+   "type": "video",
+   "name": "Price Check Dozen Eggs.mp4",
+   "start": "2027-01-04",
+   "until": "2027-02-28"
+  },
+  {
    "file": "media/52_Christmas_Breakfasts_All_Stores_TV_1920x1080.png",
    "seconds": 20,
    "type": "image",
@@ -146,6 +154,14 @@
    "start": "2027-01-04"
   },
   {
+   "file": "media/169_Name_That_Part_Expansion_Valve.mp4",
+   "seconds": 19,
+   "type": "video",
+   "name": "Name That Part Expansion Valve.mp4",
+   "start": "2027-01-18",
+   "until": "2027-02-28"
+  },
+  {
    "file": "media/120_Bumped_the_Switch_Meme_1977.png",
    "seconds": 15,
    "type": "image",
@@ -195,6 +211,14 @@
    "type": "image",
    "name": "NC Snow Record Fun Fact.png",
    "start": "2027-01-04"
+  },
+  {
+   "file": "media/170_Name_That_Part_Capacitor.mp4",
+   "seconds": 19,
+   "type": "video",
+   "name": "Name That Part Capacitor.mp4",
+   "start": "2027-01-04",
+   "until": "2027-02-28"
   },
   {
    "file": "media/08_ACR_Deer_Contest.png",
@@ -253,6 +277,14 @@
    "start": "2027-01-04"
   },
   {
+   "file": "media/171_Price_Check_Cola.mp4",
+   "seconds": 15,
+   "type": "video",
+   "name": "Price Check Cola.mp4",
+   "start": "2027-01-18",
+   "until": "2027-02-28"
+  },
+  {
    "file": "media/13_ACR_Milwaukee_TV_3_M18_Tools_1920x1080.png",
    "seconds": 20,
    "type": "image",
@@ -293,6 +325,102 @@
    "seconds": 37,
    "type": "video",
    "name": "410A_Gas_Packs_Promo_1920x1080.mp4"
+  },
+  {
+   "file": "media/156_This_Week_in_1977_Jan_04.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "This Week in 1977 Jan 04.png",
+   "start": "2027-01-04",
+   "until": "2027-01-10"
+  },
+  {
+   "file": "media/157_This_Week_in_1977_Jan_11.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "This Week in 1977 Jan 11.png",
+   "start": "2027-01-11",
+   "until": "2027-01-17"
+  },
+  {
+   "file": "media/158_This_Week_in_1977_Jan_18.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "This Week in 1977 Jan 18.png",
+   "start": "2027-01-18",
+   "until": "2027-01-24"
+  },
+  {
+   "file": "media/159_This_Week_in_1977_Jan_25.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "This Week in 1977 Jan 25.png",
+   "start": "2027-01-25",
+   "until": "2027-01-31"
+  },
+  {
+   "file": "media/160_This_Week_in_1977_Feb_01.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "This Week in 1977 Feb 01.png",
+   "start": "2027-02-01",
+   "until": "2027-02-07"
+  },
+  {
+   "file": "media/161_This_Week_in_1977_Feb_08.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "This Week in 1977 Feb 08.png",
+   "start": "2027-02-08",
+   "until": "2027-02-14"
+  },
+  {
+   "file": "media/162_This_Week_in_1977_Feb_15.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "This Week in 1977 Feb 15.png",
+   "start": "2027-02-15",
+   "until": "2027-02-21"
+  },
+  {
+   "file": "media/163_This_Week_in_1977_Feb_22.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "This Week in 1977 Feb 22.png",
+   "start": "2027-02-22",
+   "until": "2027-02-28"
+  },
+  {
+   "file": "media/164_This_Week_in_1977_Mar_01.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "This Week in 1977 Mar 01.png",
+   "start": "2027-03-01",
+   "until": "2027-03-07"
+  },
+  {
+   "file": "media/165_This_Week_in_1977_Mar_08.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "This Week in 1977 Mar 08.png",
+   "start": "2027-03-08",
+   "until": "2027-03-14"
+  },
+  {
+   "file": "media/166_This_Week_in_1977_Mar_15.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "This Week in 1977 Mar 15.png",
+   "start": "2027-03-15",
+   "until": "2027-03-21"
+  },
+  {
+   "file": "media/167_This_Week_in_1977_Mar_22.png",
+   "seconds": 15,
+   "type": "image",
+   "name": "This Week in 1977 Mar 22.png",
+   "start": "2027-03-22",
+   "until": "2027-03-28"
   },
   {
    "file": "media/16_ACR_Weekly_Forecast_2026-12-28_TV_1920x1080.mp4",
@@ -341,6 +469,14 @@
    "seconds": 15,
    "type": "image",
    "name": "Winter Callback Tip 03.png",
+   "start": "2027-01-04",
+   "until": "2027-02-28"
+  },
+  {
+   "file": "media/172_Price_Check_Hamburger.mp4",
+   "seconds": 15,
+   "type": "video",
+   "name": "Price Check Hamburger.mp4",
    "start": "2027-01-04",
    "until": "2027-02-28"
   },
@@ -401,6 +537,14 @@
    "start": "2027-01-04"
   },
   {
+   "file": "media/173_Name_That_Part_Blower_Wheel.mp4",
+   "seconds": 19,
+   "type": "video",
+   "name": "Name That Part Blower Wheel.mp4",
+   "start": "2027-01-18",
+   "until": "2027-02-28"
+  },
+  {
    "file": "media/25_ACR_Milwaukee_TV_2_Press_Tools_1920x1080.png",
    "seconds": 20,
    "type": "image",
@@ -444,6 +588,14 @@
    "until": "2027-01-31"
   },
   {
+   "file": "media/174_Name_That_Part_Contactor.mp4",
+   "seconds": 19,
+   "type": "video",
+   "name": "Name That Part Contactor.mp4",
+   "start": "2027-01-04",
+   "until": "2027-02-28"
+  },
+  {
    "file": "media/132_Tech_Tip_01_1977.png",
    "seconds": 20,
    "type": "image",
@@ -471,6 +623,14 @@
    "type": "image",
    "name": "Radio Cabinet Cooler Fun Fact.png",
    "start": "2027-01-04"
+  },
+  {
+   "file": "media/175_Price_Check_Steak.mp4",
+   "seconds": 15,
+   "type": "video",
+   "name": "Price Check Steak.mp4",
+   "start": "2027-01-18",
+   "until": "2027-02-28"
   },
   {
    "file": "media/27_ACR_Streamline_Milwaukee_Promo_1920x1080.mp4",
@@ -521,6 +681,14 @@
    "start": "2027-01-04"
   },
   {
+   "file": "media/176_Price_Check_Ice_Cream.mp4",
+   "seconds": 15,
+   "type": "video",
+   "name": "Price Check Ice Cream.mp4",
+   "start": "2027-01-04",
+   "until": "2027-02-28"
+  },
+  {
    "file": "media/32_Video_88efa417.mp4",
    "seconds": 15,
    "type": "video",
@@ -569,6 +737,14 @@
    "type": "image",
    "name": "Half the Energy Fun Fact.png",
    "start": "2027-01-04"
+  },
+  {
+   "file": "media/177_Name_That_Part_Defrost_Timer.mp4",
+   "seconds": 19,
+   "type": "video",
+   "name": "Name That Part Defrost Timer.mp4",
+   "start": "2027-01-18",
+   "until": "2027-02-28"
   },
   {
    "file": "media/35_R410A_Campaign_Motion_16x9_1920x1080.mp4",
@@ -633,6 +809,14 @@
    "type": "image",
    "name": "Surplus Furnaces Simple.png",
    "repeat_min": 4
+  },
+  {
+   "file": "media/178_Name_That_Part_Igniter.mp4",
+   "seconds": 19,
+   "type": "video",
+   "name": "Name That Part Igniter.mp4",
+   "start": "2027-01-04",
+   "until": "2027-02-28"
   },
   {
    "file": "media/141_Alice_Parker_Fun_Fact_1977.png",
@@ -709,6 +893,14 @@
    "type": "image",
    "name": "1977 Prices.png",
    "start": "2027-01-04"
+  },
+  {
+   "file": "media/179_Price_Check_Coffee.mp4",
+   "seconds": 15,
+   "type": "video",
+   "name": "Price Check Coffee.mp4",
+   "start": "2027-01-18",
+   "until": "2027-02-28"
   },
   {
    "file": "media/145_Tech_Tip_03_1977.png",
