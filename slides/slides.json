@@ -665,7 +665,7 @@
    "seconds": 60,
    "type": "video",
    "name": "ACR 2026 Wrapped TV.mp4",
-   "until": "2027-01-10"
+   "until": "2027-01-03"
   },
   {
    "file": "media/109_LG_ArtCool_Simple_1920x1080.png",
@@ -750,7 +750,8 @@
    "file": "media/35_R410A_Campaign_Motion_16x9_1920x1080.mp4",
    "seconds": 22,
    "type": "video",
-   "name": "R410A_Campaign_Motion_16x9_1920x1080.mp4"
+   "name": "R410A_Campaign_Motion_16x9_1920x1080.mp4",
+   "off": true
   },
   {
    "file": "media/53_ACR_Deer_Contest_November_Winner_Mike_Cromer_1920x1080.png",
