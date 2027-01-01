@@ -229,7 +229,7 @@ html,body{margin:0;padding:0;background:#00467A;overflow:hidden}
 #st77{display:none}
 #stage.s77{background:#F6ECD8}
 #stage.s77 .blob,#stage.s77 #grain,#stage.s77 #leaves,#stage.s77 #plate,#stage.s77 #credit,#stage.s77 #snowfx{display:none}
-#stage.s77 #st77{display:block;position:absolute;left:0;top:1008px;width:1920px;height:72px;
+#stage.s77 #st77{display:block;position:absolute;left:360px;top:1008px;width:1560px;height:72px;border-radius:36px 0 0 36px;
   background:linear-gradient(180deg,#0B3A66 0 12px,#006EB7 12px 24px,#62B5E5 24px 36px,#EDAE2B 36px 48px,#E2711D 48px 60px,#DA3D3D 60px 72px)}
 #stage.s77 .glass{background:#211713!important;border:0;box-shadow:0 10px 26px rgba(60,35,10,.28)!important}
 #stage.s77 .glass:after{display:none}
@@ -238,7 +238,7 @@ html,body{margin:0;padding:0;background:#00467A;overflow:hidden}
 #stage.s77 #tick{left:0;right:0;height:122px!important;-webkit-mask-image:none;mask-image:none}
 #stage.s77 #crawl{height:122px!important}
 #stage.s77 #crawl .m{font-family:AG;font-size:42px!important;letter-spacing:-1.7px;color:#211713!important;text-shadow:none}
-#stage.s77 #logo{left:40px!important;top:880px!important;width:334px!important}
+#stage.s77 #logo{left:44px!important;top:866px!important;width:auto!important;height:200px!important}
 #stage.s77 #clock{border-radius:16px;padding:0 24px;font-family:AG;font-size:34px;letter-spacing:-1px;color:#F6ECD8!important;text-transform:none}
 #stage.s77 #clock .d{color:#EDAE2B!important}
 #stage.s77 #cardwrap{border-radius:26px}
@@ -325,7 +325,7 @@ var S77_UNTIL = "";                /* first day after it. Empty = no end */
   var VHS=_lk?_lk[1]==='vhs':XMAS;   /* VHS Christmas look is the Christmas look (Anthony, Nov 29); ?look=glass shows look A */
   if(VHS){XMAS=false;E80=false;}
   var S77=_lk?_lk[1]==='77':(!VHS&&!!S77_FROM&&today>=new Date(S77_FROM+'T00:00:00')&&(!S77_UNTIL||today<new Date(S77_UNTIL+'T00:00:00')));
-  if(S77){XMAS=false;E80=false;stage.classList.add('s77');
+  if(S77){XMAS=false;E80=false;stage.classList.add('s77');document.getElementById('logo').src='assets/acr-50th-logo.png';
     var _o7=document.getElementById('tyimg'),_c7=document.createElement('div');_c7.id='tyimg';
     _c7.innerHTML='<div id="c77"><div class="m on">Thank<br>you.<small>For choosing ACR</small></div><div class="m">Since<br>1977.<small>And still here for you</small></div></div>';
     _o7.parentNode.replaceChild(_c7,_o7);_c7.style.cssText='position:absolute;left:0;top:0;width:384px;height:280px';
